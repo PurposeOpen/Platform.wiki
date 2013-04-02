@@ -1,4 +1,4 @@
-Welcome to the PracticePlatformNameChanged wiki!
+Welcome to the Purpose Platform wiki!
 
 ### Developers
 
