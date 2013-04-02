@@ -1,6 +1,6 @@
 Welcome to the Purpose Platform wiki!
 
-### Developers
+### [Developers](ticePlatformNameChanged/wiki/Developers)
 
 ### Community
 - Developer discussions
