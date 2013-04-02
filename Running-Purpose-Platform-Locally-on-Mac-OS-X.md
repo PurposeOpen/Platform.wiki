@@ -24,7 +24,7 @@ Install the gems:
 
 ### Database
 
-Currently the Purpose Platform runs on MySQL. If you need to install MySQL,[homebrew](https://github.com/mxcl/homebrew) is a great way to do it.
+Currently the Purpose Platform runs on MySQL. If you need to install MySQL, [homebrew](https://github.com/mxcl/homebrew) is a great way to do it.
 
 Create the development and testing environment tables:  
 `rake db:create`
