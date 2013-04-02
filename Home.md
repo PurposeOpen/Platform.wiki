@@ -5,3 +5,5 @@ Welcome to the PracticePlatformNameChanged wiki!
 ### Community
 - Developer discussions
 - General discussions
+
+### License
