@@ -108,3 +108,23 @@
 ### To serve assets from server
 - `bundle exec rake assets:precompile`
 - Update config/environments/production.rb to: config.serve_static_assets = true
+
+## Dependencies installation steps
+
+### Memcached
+- Install:  
+`sudo apt-get install memcached`  
+- Allow remote connections:  
+`sudo vim /etc/memcached.conf`
+- Update -l 127.0.0.1 to -l 0.0.0.0
+- Allow incoming connections through firewall:  
+`sudo iptables -A INPUT -p tcp --dport 11211 -j ACCEPT`
+- Restart memcached:  
+`sudo /etc/init.d/memcached restart`
+
+### Cron jobs
+- `crontab -e`
+- Add the following entries:  
+`@reboot /var/www/platform/cron_runner.sh "clockwork lib/tasks/clock.rb" "/var/www/platform/log/clock.log"`  
+`@reboot QUEUE=default /var/www/platform/cron_runner.sh "rake jobs:work" "/var/www/platform/log/worker.log"`  
+`@reboot QUEUE=list_cutter_blaster /var/www/platform/cron_runner.sh "rake jobs:work" "/var/www/platform/log/list_cutter_blaster.log"`
