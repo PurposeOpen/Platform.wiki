@@ -1,6 +1,6 @@
 Welcome to the Purpose Platform wiki!
 
-### [Developers](https://github.com/PurposeOpen/PracticePlatformNameChanged/wiki/Developers)
+### [Developers](https://github.com/PurposeOpen/Platform/wiki/Developers)
 
 ### Community
 - [Developer discussions](http://groups.google.com/group/purpose-platform-dev)

@@ -1,9 +1,9 @@
-### [Getting Started](https://github.com/PurposeOpen/PracticePlatformNameChanged/wiki/Getting-Started)
+### [Getting Started](https://github.com/PurposeOpen/Platform/wiki/Getting-Started)
 
-### [How to Contribute](https://github.com/PurposeOpen/PracticePlatformNameChanged/wiki/How-to-Contribute)
+### [How to Contribute](https://github.com/PurposeOpen/Platform/wiki/How-to-Contribute)
 
-### [Roadmap](https://github.com/PurposeOpen/PracticePlatformNameChanged/wiki/Roadmap)
+### [Roadmap](https://github.com/PurposeOpen/Platform/wiki/Roadmap)
 
-### [API Docs](https://github.com/PurposeOpen/PracticePlatformNameChanged/wiki/API-Docs)
+### [API Docs](https://github.com/PurposeOpen/Platform/wiki/API-Docs)
 
-### [Hosting](https://github.com/PurposeOpen/PracticePlatformNameChanged/wiki/Hosting)
+### [Hosting](https://github.com/PurposeOpen/Platform/wiki/Hosting)

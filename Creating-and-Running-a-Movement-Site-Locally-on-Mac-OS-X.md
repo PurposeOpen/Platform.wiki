@@ -4,15 +4,15 @@ Porpoise comprises components that are common across movement sites running on t
 
 ### Gems
 
-Move into your local movement repository in a terminal window. If Porpoise didn't create a .rvmrc file, create one with an appropriate gemset name for your movement. Follow the [steps](https://github.com/PurposeOpen/PracticePlatformNameChanged/wiki/Running-Purpose-Platform-Locally-on-Mac-OS-X#gems) for the Purpose Platform to install the gems for the movement.
+Move into your local movement repository in a terminal window. If Porpoise didn't create a .rvmrc file, create one with an appropriate gemset name for your movement. Follow the [steps](https://github.com/PurposeOpen/Platform/wiki/Running-Purpose-Platform-Locally-on-Mac-OS-X#gems) for the Purpose Platform to install the gems for the movement.
 
 ### Environment Variables
 
-Set up the [environment variables](https://github.com/PurposeOpen/PracticePlatformNameChanged/wiki/Environment-Variables) that are required in order for the movement site to work with the Purpose Platform.
+Set up the [environment variables](https://github.com/PurposeOpen/Platform/wiki/Environment-Variables) that are required in order for the movement site to work with the Purpose Platform.
 
 ### Movement Content in Purpose Platform
 
-[Seed sample content into the Purpose Platform](https://github.com/PurposeOpen/PracticePlatformNameChanged/wiki/Running-Purpose-Platform-Locally-on-Mac-OS-X#seed-data). This should create a platform administrator user account with the username 'admin@admin.com' and password 'password'. Log in with this account and create a movement with your movement's name.
+[Seed sample content into the Purpose Platform](https://github.com/PurposeOpen/Platform/wiki/Running-Purpose-Platform-Locally-on-Mac-OS-X#seed-data). This should create a platform administrator user account with the username 'admin@admin.com' and password 'password'. Log in with this account and create a movement with your movement's name.
 
 ### Up and Running
 - Start a local server running the Purpose Platform.
