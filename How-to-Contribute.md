@@ -6,7 +6,9 @@ The branching model is based on one [described](http://nvie.com/posts/a-successf
 
 ![branching model](https://purpose-platform.s3.amazonaws.com/github.wiki.images/platform_branching_model.png)
 
-### Important Notes
+### \*Important Notes\*
+- Work on a feature branch off of 'develop' branch, not master or a branch of master.
+- [Rebase](http://schacon.github.io/git/git-rebase.html) instead of merge. When updating your local 'develop' branch with remote 'develop', and when updating a feature branch with changes in 'develop' branch, rebase instead of merge.
 
 ### Set Up the Repository
 
