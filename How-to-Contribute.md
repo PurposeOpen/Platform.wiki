@@ -1,4 +1,4 @@
-We'd love to have your contributions to the Purpose Platform. Your code will help provide 
+We'd love to have your contributions to the Purpose Platform. Your code will help provide global movements with the tools they need to grow and effect positive social change.
 
 
 Branching Model
