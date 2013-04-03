@@ -1,3 +1,5 @@
+These docs were developed on [Linode](http://www.linode.com/).
+
 ## MySQL server installation steps
 
 ### Install MySQL
