@@ -15,6 +15,10 @@ Suggested Addons
 - Memcache
 - Heroku Scheduler for running `rake cron:update_email_stats`
 
+### Deploy your Purpose Platform App
+Creating a Heroku app from the repo's directory [creates a remote](https://devcenter.heroku.com/articles/git) named 'heroku'. Some people rename their remotes to reflect their apps ('production', 'staging' etc.). The configs can be changed by editing .git/config.
+- deploy:  
+`git push heroku master`
 
 ### Create Your Movement App
 
