@@ -15,4 +15,12 @@ Creates a new Member on Platform for given movement id
 | member[country_iso] <br>`Optional` | New Member Country ISO Code              |
 | member[postcode] <br>`Optional` | New Member Postal Code Address              |
 
+## **Example Request**
+
+***
+
+Content-Type: application/x-www-form-urlencoded<br>
+Accept-Language: en<br>
+member%5Bemail%5D=newmember%40example.com<br>
+
 [back](https://github.com/PurposeOpen/Platform/wiki/API-Docs)
