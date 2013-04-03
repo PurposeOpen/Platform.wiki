@@ -20,18 +20,25 @@ The branching model is based on one [described](http://nvie.com/posts/a-successf
 `git checkout branch feature_name`
 
 ### Work on a Feature
-- Make sure 'develop' and feature branches are up to date with upstream 'develop':  
+- Update 'develop' and feature branches with upstream 'develop':  
 `git fetch upstream; git checkout develop; git pull --rebase upstream develop`  
 `git checkout feature_name; git rebase develop;`
 - Work on the feature and commit the code:  
 `git add . ; git commit -m 'commit message'`
 - Push feature branch to GitHub:  
 `git push origin feature_name`
+- Repeat these steps until the feature is complete.
 
 ### Prepare the Feature for a Pull Request
+- Update 'develop' and feature branches with upstream 'develop':  
+`git fetch upstream; git checkout develop; git pull --rebase upstream develop`  
+`git checkout feature_name; git rebase develop;`
+- Run tests
+- Push feature branch to GitHub:  
+`git push origin feature_name`
 
 ### Submit Pull Request
-
+- [Submit a pull request](https://help.github.com/articles/using-pull-requests) via GitHub.
 
 ***
 
