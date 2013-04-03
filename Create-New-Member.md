@@ -1,1 +1,1 @@
-**# /api/movements/:movement_id/members(.:format)**
+# **POST /api/movements/:movement_id/members(.:format)**
