@@ -13,6 +13,20 @@ The branching model is based on one [described](http://nvie.com/posts/a-successf
 ### Set Up the Repository
 - [Fork, clone, and set the upstream remote](https://help.github.com/articles/fork-a-repo) for the [project](https://github.com/PurposeOpen/Platform).
 
+### Create a Feature Branch
+- Update 'develop' with upstream 'develop':  
+`git fetch upstream; git checkout develop; git pull --rebase upstream develop`
+- Create a feature branch:  
+`git checkout branch feature_name`
+
+### Work on a Feature
+- Make sure 'develop' and feature branches are up to date with upstream 'develop':  
+`git fetch upstream; git checkout develop; git pull --rebase upstream develop`  
+`git checkout feature_name; git rebase develop;`
+- Work on the feature and commit the code:  
+`git add . ; git commit -m 'commit message'`
+- Push feature branch to GitHub:  
+`git push origin feature_name`
 
 ### Prepare the Feature for a Pull Request
 
