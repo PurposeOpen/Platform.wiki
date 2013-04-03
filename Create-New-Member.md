@@ -17,7 +17,7 @@ Creates a new Member on Platform for given movement id
 
 ## **Example Request**
 
-***
+
 
 Content-Type: application/x-www-form-urlencoded<br>
 Accept-Language: en<br>
