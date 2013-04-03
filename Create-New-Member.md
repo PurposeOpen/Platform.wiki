@@ -17,10 +17,49 @@ Creates a new Member on Platform for given movement id
 
 ## **Example Request**
 
-
-
 Content-Type: application/x-www-form-urlencoded<br>
 Accept-Language: en<br>
 member%5Bemail%5D=newmember%40example.com<br>
 
+## **Example Response**
+
+201 (Created)<br>
+Content-Type: application/json<br>
+```javascript
+{"success":true,
+"next_page_identifier":1001,
+"member_id":123,
+"country_iso":null,
+ "created_at":"2013-02-22T16:43:25Z",
+ "created_by":null,
+ "deleted_at":null,
+ "email":"newmember@example.com",
+ "first_name":null,
+ "home_number":null,
+ "id":123,
+ "is_admin":false,
+ "is_member":true,
+ "is_volunteer":false,
+ "join_email_sent":true,
+ "language_id":1,
+ "last_name":null,
+ "mobile_number":null,
+ "movement_id":1,
+ "name_safe":true,
+ "permanently_unsubscribed":null,
+ "postcode":null,
+ "postcode_id":null,
+ "random":0.326443,
+ "source":"movement",
+ "state":null,
+ "street_address":null,
+ "suburb":null,
+ "tags":"",
+ "updated_at":"2013-02-22T16:43:25Z",
+ "updated_by":null,
+ "success":true,
+ "next_page_identifier":"join",
+ "member_id":123
+}
+```
 [back](https://github.com/PurposeOpen/Platform/wiki/API-Docs)
