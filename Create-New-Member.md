@@ -6,4 +6,4 @@
 | member[email]      |               |
 | member[first_name] |               |
 
-[back]: https://github.com/PurposeOpen/Platform/wiki/API-Docs
+[back](https://github.com/PurposeOpen/Platform/wiki/API-Docs)
