@@ -3,7 +3,7 @@
 Creates a new Member on Platform for given movement id
 
 | Parameters         |               |
-| ------------------ |:-------------:|
+| ------------------ | ------------- |
 | movement_id  <br>`Mandatory`      | Movement Id for which we want to create a new Member               |
 | member[email] <br>`Mandatory`      | New Member Email Adress              |
 | member[first_name] <br>`Optional` | New Member First Name              |
