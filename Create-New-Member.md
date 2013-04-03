@@ -1,0 +1,1 @@
+**# /api/movements/:movement_id/members(.:format)**
