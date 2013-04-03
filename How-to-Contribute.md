@@ -11,6 +11,8 @@ The branching model is based on one [described](http://nvie.com/posts/a-successf
 - [Rebase](http://schacon.github.io/git/git-rebase.html) instead of merge. When updating your local 'develop' branch with remote 'develop', and when updating a feature branch with changes in 'develop' branch, rebase instead of merge.
 
 ### Set Up the Repository
+- [Fork, clone, and set the upstream remote](https://help.github.com/articles/fork-a-repo) for the [project](https://github.com/PurposeOpen/Platform).
+
 
 ### Prepare the Feature for a Pull Request
 
