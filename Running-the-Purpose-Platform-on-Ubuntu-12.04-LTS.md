@@ -1,11 +1,110 @@
 ## MySQL server installation steps
 
 ### Install MySQL
-`sudo apt-get update && sudo apt-get upgrade`  
-`sudo apt-get install mysql-server mysql-client`  
+- `sudo apt-get update && sudo apt-get upgrade`  
+- `sudo apt-get install mysql-server mysql-client`  
 
 ### Configure MySQL to be available for remote TCP connections
 - Edit /etc/mysql/my.cnf and comment out the bind_address setting
 - Execute the following queries:  
 `GRANT ALL ON *.* to root@'%' IDENTIFIED BY '<root password>';`  
 `FLUSH PRIVILEGES;`
+
+## Web server installation steps
+
+### Create user
+- `adduser platform -m -s /bin/bash`  
+- `passwd platform`  
+- Log out and log in with platform user
+
+### Install git
+- `sudo apt-get install git`  
+
+### Install RVM
+- `sudo apt-get update`
+- `sudo apt-get install build-essential`
+- `curl -L https://get.rvm.io | bash -s stable --ruby`
+
+### Clone Platform repository:
+- `mkdir -p /var/www && git clone https://github.com/PurposeOpen/Platform.git -b vps /var/www/platform`
+
+### Install libs and gems:
+- `sudo apt-get install libmysql-ruby libmysqlclient-dev libcurl4-openssl-dev`
+- `cd /var/www/platform && bundle install`
+
+### Install Nginx & Passenger (for details on RVM integration see http://blog.phusion.nl/2010/09/21/phusion-passenger-running-multiple-ruby-versions/ and https://rvm.io/integration/passenger)
+- `rvm use 1.9.3-p194`
+- `gem install passenger --pre --version 3.9.2.beta`
+- `rvmsudo passenger-install-nginx-module`
+- `wget -O init-deb.sh http://library.linode.com/assets/660-init-deb.sh`
+- `sudo mv init-deb.sh /etc/init.d/nginx`
+- `sudo chmod +x /etc/init.d/nginx`
+- `sudo /usr/sbin/update-rc.d -f nginx defaults`
+
+### Deploy the application
+- `sudo vim /opt/nginx/conf/nginx.conf`
+- Update as follows:
+
+        user platform;
+        worker_processes  1;
+
+        events {
+            worker_connections  1024;
+        }
+
+        http {
+            passenger_root /home/platform/.rvm/gems/ruby-1.9.3-p194/gems/passenger-3.9.2.beta;
+            passenger_ruby /home/platform/.rvm/wrappers/ruby-1.9.3-p194/ruby;
+
+            include       mime.types;
+            default_type  application/octet-stream;
+
+            log_format  main  '$remote_addr - $remote_user [$time_local] "$request" '
+                              '$status $body_bytes_sent "$http_referer" '
+                              '"$http_user_agent" "$http_x_forwarded_for"';
+
+            sendfile        on;
+
+            keepalive_timeout  65;
+
+            server {
+                listen       80;
+                server_name  vps.platform.purpose.com;
+
+                access_log  /var/www/platform/log/access.log main;
+                error_log /var/www/platform/log/production.log info;
+
+                passenger_enabled on;
+                rails_env production;
+
+                root /var/www/platform/public;
+
+                error_page   500 502 503 504  /50x.html;
+                location = /50x.html {
+                    root   html;
+                }
+            }
+
+            # HTTPS server
+            #
+            server {
+                listen       443;
+                server_name  vps.platform.purpose.com;
+
+                access_log  /var/www/platform/log/access.log main;
+                error_log /var/www/platform/log/production.log info;
+
+                ssl                  on;
+                ssl_certificate      /var/www/platform/certs/cacert.pem;
+                ssl_certificate_key  /var/www/platform/certs/server.key;
+
+                passenger_enabled on;
+                rails_env production;
+
+                root /var/www/platform/public;
+            }
+        }
+
+### To serve assets from server
+- `bundle exec rake assets:precompile`
+- Update config/environments/production.rb to: config.serve_static_assets = true
