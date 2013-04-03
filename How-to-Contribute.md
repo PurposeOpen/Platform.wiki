@@ -33,11 +33,11 @@ The branching model is based on one [described](http://nvie.com/posts/a-successf
 - Update 'develop' and feature branches with upstream 'develop':  
 `git fetch upstream; git checkout develop; git pull --rebase upstream develop`  
 `git checkout feature_name; git rebase develop;`
-- Run tests
+- Make sure all tests pass.
 - Push feature branch to GitHub:  
 `git push origin feature_name`
 
-### Submit Pull Request
+### Submit a Pull Request
 - [Submit a pull request](https://help.github.com/articles/using-pull-requests) via GitHub.
 
 ***
