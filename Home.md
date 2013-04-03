@@ -1,5 +1,7 @@
 Welcome to the Purpose Platform wiki!
 
+The Purpose Platform is a global open source project committed to building multilingual campaigning and organizing tools for social good.
+
 ### [Developers](https://github.com/PurposeOpen/Platform/wiki/Developers)
 
 ### Community
