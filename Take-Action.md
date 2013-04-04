@@ -6,28 +6,28 @@ Take action on the requested action page's ask module which can be a Petition, D
 | ------------------ | ------------- |
 | movement_id<br>`Mandatory` | Movement Id for which we want to retrieve member fields |
 | id<br>`Mandatory` | Action Page Id |
-| member_info[first_name]<br>`Optional` |  |
-| member_info[last_name]<br>`Optional` |  |
-| member_info[country]<br>`Optional` |  |
-| member_info[postcode]<br>`Optional` |  |
-| member_info[email]<br>`Mandatory` |  |
-| member_info[mobile_number]<br>`Optional` |  |
-| member_info[home_number]<br>`Optional` |  |
-| member_info[suburb]<br>`Optional` |  |
-| member_info[street_address]<br>`Optional` |  |
-| action_info[comment]<br>`Petitions`<br>`Optional` |  |
-| action_info[currency]<br>`Donations`<br>`Mandatory` |  |
-| action_info[amount]<br>`Donations`<br>`Mandatory` |  |
-| action_info[payment_method]<br>`Donations`<br>`Mandatory` |  |
+| member_info[first_name]<br>`Optional` | Member First Name |
+| member_info[last_name]<br>`Optional` | Member Last Name  |
+| member_info[country]<br>`Optional` | Member Country  |
+| member_info[postcode]<br>`Optional` | Member Postcode address |
+| member_info[email]<br>`Mandatory` |  Member email address |
+| member_info[mobile_number]<br>`Optional` | Member mobile number |
+| member_info[home_number]<br>`Optional` | Member home number  |
+| member_info[suburb]<br>`Optional` | Member suburb address |
+| member_info[street_address]<br>`Optional` | Member address |
+| action_info[comment]<br>`Petitions`<br>`Optional` | Petition comment |
+| action_info[currency]<br>`Donations`<br>`Mandatory` | Donation Currency |
+| action_info[amount]<br>`Donations`<br>`Mandatory` | Donation Amount |
+| action_info[payment_method]<br>`Donations`<br>`Mandatory` | Donation Payment Method |
 | action_info[order_id]<br>`Donations`<br>`Optional` |  |
 | action_info[transaction_id]<br>`Donations`<br>`Optional` |  |
 | action_info[subscription_id]<br>`Donations`<br>`Optional` |  |
 | action_info[subscription_amount]<br>`Donations`<br>`Optional` |  |
 | action_info[confirmed]<br>`Donations`<br>`Mandatory` |  |
 | action_info[frequency]<br>`Donations`<br>`Mandatory` |  |
-| action_info[cc_me]<br>`Email Targets`<br>`Optional` |  |
-| action_info[subject]<br>`Email Targets`<br>`Optional` |  |
-| action_info[body]<br>`Email Targets`<br>`Optional` |  |
+| action_info[cc_me]<br>`Email Targets`<br>`Optional` | Emails Targets cc/me |
+| action_info[subject]<br>`Email Targets`<br>`Optional` | Email Targets Subject |
+| action_info[body]<br>`Email Targets`<br>`Optional` |  Email Targets Body|
 
 
 ## **Status Code**
