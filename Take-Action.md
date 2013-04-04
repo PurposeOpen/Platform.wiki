@@ -34,7 +34,4 @@ Content-Type: application/json<br>
 }
 ```
 
-**Remark:**
-Depends on fields configured as required, optional, refresh or hidden (not retrieved).
-
 [back](https://github.com/PurposeOpen/Platform/wiki/API-Docs)
