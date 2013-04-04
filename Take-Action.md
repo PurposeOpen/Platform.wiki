@@ -19,12 +19,12 @@ Take action on the requested action page's ask module which can be a Petition, D
 | action_info[currency]<br>`Donations`<br>`Mandatory` | Donation Currency |
 | action_info[amount]<br>`Donations`<br>`Mandatory` | Donation Amount |
 | action_info[payment_method]<br>`Donations`<br>`Mandatory` | Donation Payment Method |
-| action_info[order_id]<br>`Donations`<br>`Optional` |  |
-| action_info[transaction_id]<br>`Donations`<br>`Optional` |  |
-| action_info[subscription_id]<br>`Donations`<br>`Optional` |  |
-| action_info[subscription_amount]<br>`Donations`<br>`Optional` |  |
-| action_info[confirmed]<br>`Donations`<br>`Mandatory` |  |
-| action_info[frequency]<br>`Donations`<br>`Mandatory` |  |
+| action_info[order_id]<br>`Donations`<br>`Optional` | Donation order id |
+| action_info[transaction_id]<br>`Donations`<br>`Optional` | Donation transaction id |
+| action_info[subscription_id]<br>`Donations`<br>`Optional` | Donation subscription id |
+| action_info[subscription_amount]<br>`Donations`<br>`Optional` | Donation Subscription amount |
+| action_info[confirmed]<br>`Donations`<br>`Mandatory` | Donation confirmation |
+| action_info[frequency]<br>`Donations`<br>`Mandatory` | Donation frequency |
 | action_info[cc_me]<br>`Email Targets`<br>`Optional` | Emails Targets cc/me |
 | action_info[subject]<br>`Email Targets`<br>`Optional` | Email Targets Subject |
 | action_info[body]<br>`Email Targets`<br>`Optional` |  Email Targets Body|
