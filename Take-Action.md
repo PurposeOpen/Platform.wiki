@@ -1,0 +1,40 @@
+**POST /api/movements/:movement_id/action_pages/:id/take_action(.:format)**
+
+Take action on the requested action page's ask module which can be a Petition, Donation, Email Targerts, Join or Unsubscribe.
+
+| Parameters         |               |
+| ------------------ | ------------- |
+| movement_id<br>`Mandatory` | Movement Id for which we want to retrieve member fields |
+
+
+## **Status Code**
+
+`201` if Successful <br>
+`500` If an error occur
+
+## **Example Request**
+
+Content-Type: application/x-www-form-urlencoded
+Accept-Language: "en"
+
+Petition example:
+member%5Bemail%5D=newmember%40example.com&member_info%5Bfirst_name%5D=John&member_info%5Blast_name%5D=Doe&member_info%5Bcountry%5D=us&member_info%5Bpostcode%5D=10011&member_info%5Bmobile_number%5D=5555555&member_info%5Bhome_number%5D=5554444&member_info%5Bsuburb%5D=NY&member_info%5Bstreet_address%5D=5th Avenue 1234&action_info%5Bcomment%5D=This is a great comment
+
+Donation example:
+
+member%5Bemail%5D=newmember%40example.com&member_info%5Bfirst_name%5D=John&member_info%5Blast_name%5D=Doe&member_info%5Bcountry%5D=us&member_info%5Bpostcode%5D=10011&member_info%5Bmobile_number%5D=5555555&member_info%5Bhome_number%5D=5554444&member_info%5Bsuburb%5D=NY&member_info%5Bstreet_address%5D=5th Avenue 1234&action_info%5Bcurrency%5D=usd&action_info%5Bamount%5D=1000&action_info%5Bpayment_method%5D=credit_card&action_info%5Border_id%5D=1234-12345-1234-12345&action_info%5Btransaction_id%5D=6789-67890-6789-67890&action_info%5Bconfirmed%5D=true&action_info%5Bfrequency%5D=one_off
+
+## **Example Response**
+201 (OK)<br>
+Content-Type: application/json<br>
+```javascript
+{"success":true,
+"next_page_identifier":1234,
+"member_id":1000
+}
+```
+
+**Remark:**
+Depends on fields configured as required, optional, refresh or hidden (not retrieved).
+
+[back](https://github.com/PurposeOpen/Platform/wiki/API-Docs)
