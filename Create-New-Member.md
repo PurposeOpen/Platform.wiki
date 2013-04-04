@@ -15,6 +15,11 @@ Creates a new Member on Platform for given movement id
 | member[country_iso] <br>`Optional` | New Member Country ISO Code              |
 | member[postcode] <br>`Optional` | New Member Postal Code Address              |
 
+## **Status Code**
+
+`201` if Successful <br>
+`422` if Failed
+
 ## **Example Request**
 
 Content-Type: application/x-www-form-urlencoded<br>
@@ -62,4 +67,5 @@ Content-Type: application/json<br>
  "member_id":123
 }
 ```
+
 [back](https://github.com/PurposeOpen/Platform/wiki/API-Docs)
