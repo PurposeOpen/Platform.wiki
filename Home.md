@@ -8,4 +8,4 @@ The Purpose Platform is a global open source project committed to building multi
 - [Developer discussions](http://groups.google.com/group/purpose-platform-dev)
 - [General discussions](http://groups.google.com/group/purpose-platform-general)
 
-### License
+### [License](https://github.com/PurposeOpen/Platform/wiki/License)
