@@ -1,8 +1,9 @@
 **GET /api/movements/:movement_id/action_pages/:id(.:format)**
 Gets the Action Page with the requested ID
+
 | Parameters         |               |
 | ------------------ | ------------- |
-| movement_id  <br>`Mandatory` | Movement Id for which we want to request the Action Page |
+| movement_id  <br>`Mandatory`  | Movement Id for which we want to request the Action Page |
 | id  <br>`Mandatory`      | Requested Action Page Id |
 
 
