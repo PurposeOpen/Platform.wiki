@@ -7,6 +7,6 @@
 | [GET /api/movements/:movement_id/content_pages/:id(.:format)](https://github.com/PurposeOpen/Platform/wiki/Get-Content-Page)      | Gets the Content Page with the requested ID  |
 | [GET /api/movements/:movement_id/activity(.:format)](https://github.com/PurposeOpen/Platform/wiki/Get-Activity-Feed)      | Retrieves the activity feed for the requested Content Module ID <br> if provided, otherwise it retrieves the activity feed for the whole movement
   |
-| [GET /api/movements/:movement_id/action_pages/:id/member_fields(.:format)](https://github.com/PurposeOpen/Platform/wiki/Get-Activity-Feed)      | Retrieves the required or missing member's fields for the requested member (identified by her email)
+| [GET /api/movements/:movement_id/action_pages/:id/member_fields(.:format)](https://github.com/PurposeOpen/Platform/wiki/Get-Member-Fields)      | Retrieves the required or missing member's fields for the requested member (identified by her email)
   |
 
