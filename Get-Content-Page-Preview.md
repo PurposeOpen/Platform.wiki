@@ -58,7 +58,7 @@ Content-Type: application/json<br>
 "title":null,
 "updated_at":"2013-03-25T19:08:51Z",
 "type":"HtmlModule"}]
-}"
+}
 ```
 
 [back](https://github.com/PurposeOpen/Platform/wiki/API-Docs)
