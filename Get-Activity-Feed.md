@@ -11,8 +11,7 @@ Retrieves the activity feed for the requested Content Module ID if provided, oth
 
 ## **Status Code**
 
-`200` if Successful <br>
-`404` Not Found
+`200` if Successful 
 
 ## **Example Request**
 
