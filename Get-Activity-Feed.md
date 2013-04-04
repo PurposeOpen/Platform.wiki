@@ -15,9 +15,8 @@ Retrieves the activity feed for the requested Content Module ID if provided, oth
 
 ## **Example Request**
 
-Content-Type: application/x-www-form-urlencoded
-Accept-Language: "en"
-
+Content-Type: application/x-www-form-urlencoded<br>
+Accept-Language: "en"<br>
 module_id=1234&type=comments
 
 ## **Example Response**
