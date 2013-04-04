@@ -6,17 +6,17 @@ Sends a notification email to Platform admins reporting payment error.
 | ------------------ | ------------- |
 | movement_id<br>`Mandatory` | Movement Id |
 | id<br>`Mandatory` | Action Page Id |
-| payment_error_data[error_code]<br>`Optional` |  |
-| payment_error_data[message]<br>`Mandatory` |  |
-| payment_error_data[donation_payment_method]<br>`Mandatory` |  |
-| payment_error_data[donation_amount_in_cents]<br>`Mandatory` |  |
-| payment_error_data[donation_currency]<br>`Mandatory` |  |
-| member_info[first_name]<br>`Optional` |  |
-| member_info[last_name]<br>`Optional` |  |
-| member_info[email]<br>`Optional` |  |
-| member_info[country_iso]<br>`Optional` |  |
-| member_info[language_iso] <br>`Optional` |  |
-| member_info[reference] <br>`Optional` |  |
+| payment_error_data[error_code]<br>`Optional` | Payment error code got from Payment Gateway |
+| payment_error_data[message]<br>`Mandatory` | Payment error message got from Payment Gateway |
+| payment_error_data[donation_payment_method]<br>`Mandatory` | Payment donation method used on failed transaction |
+| payment_error_data[donation_amount_in_cents]<br>`Mandatory` | Payment donation amount in cents used on failed transaction  |
+| payment_error_data[donation_currency]<br>`Mandatory` | Payment donation currency used on failed transaction |
+| member_info[first_name]<br>`Optional` | Member first name used on failed transaction |
+| member_info[last_name]<br>`Optional` | Member last name used on failed transaction |
+| member_info[email]<br>`Optional` | Member email used on failed transaction |
+| member_info[country_iso]<br>`Optional` |  Member country iso on failed transaction |
+| member_info[language_iso] <br>`Optional` |  Member language iso used on failed transaction |
+| member_info[reference] <br>`Optional` | Member reference iso used on failed transaction  |
 
 
 ## **Status Code**
