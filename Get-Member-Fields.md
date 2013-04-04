@@ -6,8 +6,8 @@ Retrieves the required or missing member's fields for the requested member (iden
 | ------------------ | ------------- |
 | movement_id<br>`Mandatory` | Movement Id for which we want to retrieve member fields |
 | id<br>`Mandatory` | Requested Content Page Id |
+| email<br>`Mandatory` | Requested user ember email |
 | callback<br>`Mandatory` | Javascript Function to callback |
-
 
 ## **Status Code**
 
