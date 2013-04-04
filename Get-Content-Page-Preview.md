@@ -5,7 +5,7 @@ Gets the preview of the Content Page with the requested ID
 | Parameters         |               |
 | ------------------ | ------------- |
 | movement_id  <br>`Mandatory`      | Movement Id for which we want to request the Content Page Preview               |
-| id <br>`Mandatory`      | Requested Content Page Id              |
+| id  <br>`Mandatory`      | Requested Content Page Id              |
 
 
 ## **Status Code**
