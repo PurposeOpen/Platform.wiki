@@ -1,12 +1,12 @@
 **GET /api/movements/:movement_id/activity(.:format)**
 
-Retrieves the activity feed for the requested Content Module ID if provided, <br>otherwise it retrieves the activity feed for the whole movement
+Retrieves the activity feed for the requested Content Module ID if provided, otherwise it retrieves the activity feed for the whole movement
 
 | Parameters         |               |
 | ------------------ | ------------- |
 | movement_id<br>`Mandatory`      | Movement Id for which we want to retrieve the Activity Feed|
 | module_id<br>`Optional`      | Module Id for which we want to retrieve the Activity Feed              |
-| type<br>`Optional`      | Must be either 'comments' or empty / not sent. If ''comments'', retrieves only user activities which contain a comment |
+| type<br>`Optional`      | Activity Type, must be either 'comments' or empty / not sent. If ''comments'', retrieves only user activities which contain a comment |
 
 
 ## **Status Code**
