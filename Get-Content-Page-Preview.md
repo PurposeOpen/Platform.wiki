@@ -10,7 +10,7 @@ Gets the preview of the Content Page with the requested ID
 
 ## **Status Code**
 
-`201` if Successful <br>
+`200` if Successful <br>
 `404` Not Found
 
 ## **Example Request**
