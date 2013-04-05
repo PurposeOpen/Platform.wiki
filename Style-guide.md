@@ -3,15 +3,15 @@ Please add to this guide if you find any particular patterns or styles that we'v
 
 ## Table of Contents
 
-* [Coding Style](#coding-style)
-* [Syntax](#syntax)
-* [Naming](#naming)
-* [Classes](#classes)
-* [Collections](#collections)
-* [Strings](#strings)
-* [Regular Expressions](#regular-expressions)
-* [Percent Literals](#Percent Literals)
-
+* [Coding Style](https://github.com/PurposeOpen/Platform/wiki/Style-guide#coding-style) 
+* [Syntax](https://github.com/PurposeOpen/Platform/wiki/Style-guide#syntax)
+* [Naming](https://github.com/PurposeOpen/Platform/wiki/Style-guide#naming)
+* [Classes](https://github.com/PurposeOpen/Platform/wiki/Style-guide#classes)
+* [Collections](https://github.com/PurposeOpen/Platform/wiki/Style-guide#collections)
+* [Strings](https://github.com/PurposeOpen/Platform/wiki/Style-guide#strings)
+* [Regular Expressions](https://github.com/PurposeOpen/Platform/wiki/Style-guide#regular-expressions)
+* [Percent Literals](https://github.com/PurposeOpen/Platform/wiki/Style-guide#percent-literals)
+* [Misc](https://github.com/PurposeOpen/Platform/wiki/Style-guide#misc)
 
 ## Coding Style
 
@@ -566,3 +566,5 @@ Please add to this guide if you find any particular patterns or styles that we'v
     # good
     %r(^/blog/2011/(.*)$)
     ```
+
+## Misc
