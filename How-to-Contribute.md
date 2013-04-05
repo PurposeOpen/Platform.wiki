@@ -1,5 +1,6 @@
 We'd love to have your contributions to the Purpose Platform. Your code will help provide global movements with the tools they need to grow and affect change.
 
+### [Style Guide](https://github.com/PurposeOpen/Platform/wiki/Style-Guide)
 
 ### Branching Model
 The branching model is based on one [described](http://nvie.com/posts/a-successful-git-branching-model/) by [nvie](http://nvie.com/about/).
