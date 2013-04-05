@@ -17,7 +17,7 @@
   |
 | [POST /api/movements/:movement_id/action_pages/:id/donation_payment_error(.:format)](https://github.com/PurposeOpen/Platform/wiki/Donation-Payment-Error) | Sends a notification email to Platform admins reporting payment error. |
 | [GET /api/movements/:movement_id/action_pages/:id/preview(.:format)](https://github.com/PurposeOpen/Platform/wiki/Action-Page-Preview) | Gets the preview of the Action Page with the requested ID |
-| [GET /api/movements/:movement_id/action_pages/:id(.:format)](https://github.com/PurposeOpen/Platform/wiki/Action-Page-Preview) | Gets the Action Page with the requested ID |
+| [GET /api/movements/:movement_id/action_pages/:id(.:format)](https://github.com/PurposeOpen/Platform/wiki/Get-Action-Page) | Gets the Action Page with the requested ID |
 
 ## Content Pages
 
