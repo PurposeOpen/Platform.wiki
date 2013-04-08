@@ -133,19 +133,19 @@ These docs were developed on [Linode](http://www.linode.com/).
 
 ### Solr
 Solr is a search platform. It is build on Java and can be used in different ways: hosted on tomcat or any other java container or in can also be self-hosted.
-It does not use any database, it manage all the information in an internal file structure.
+It does not use any database, it manages all the information in an internal file structure.
 
-When working with Ruby&Rails you can use a gem called Sunspots that provides an nice abstraction layer that integrates smoothly with ActiveRecord API. Purpose platform uses Sunspot.
-When you save you models, the information is stored in the database and solr is notified so it can update its index.
+When working with Ruby on Rails you can use a gem called _Sunspots_ that provides an nice abstraction layer that integrates smoothly with ActiveRecord API. Purpose platform uses Sunspot.
+When you save your models, the information is stored in the database and Solr is notified so it can update its index.
 
-When you search for you models, if you know to use solr, then you have to add special code for it, if not, the search is performed with the ActiveRecord methods.
+When you search for your models, if you know to use Solr, then you have to add special code for it, if not, the search is performed with the ActiveRecord methods.
 
-Sunspot allows you to run a self-host solr instance (you don't need to install any java container), so it is totally transparent for the developer. This is fine a development environment.
+Sunspot allows you to run a self-host Solr instance (you don't need to install any java container), so it is totally transparent for the developer. This is fine for a development environment.
 
-When running on a production environment, the self-hosted strategy is not recommended, so, you should setup a solr instance on Tomcat for example. 
+When running on a production environment, the self-hosted strategy is not recommended, so you should setup a Solr instance on Tomcat for example. 
 
 To setup a Tomcat-based Solr instance you can follow these instructions: https://github.com/sunspot/sunspot/wiki/Configure-Solr-on-Ubuntu%2C-the-quickest-way
  
-For solr-tomcat instance you will need to add a configuration file for Sunspot: config/sunspot.yml to tell your application where Solr is located (when working on development this file is not need because default settings are used).
+For Solr-Tomcat instance you will need to add a configuration file for Sunspot: _config/sunspot.yml_ to tell your application where Solr is located (when working on development this file is not need because default settings are used).
 
-Our Linode server is running Solr version 1.4.1
+Our Linode server is running Solr version 1.4.1.
