@@ -147,3 +147,5 @@ When running on a production environment, the self-hosted strategy is not recomm
 To setup a Tomcat-based Solr instance you can follow these instructions: https://github.com/sunspot/sunspot/wiki/Configure-Solr-on-Ubuntu%2C-the-quickest-way
  
 For solr-tomcat instance you will need to add a configuration file for Sunspot: config/sunspot.yml to tell your application where Solr is located (when working on development this file is not need because default settings are used).
+
+Our Linode server is running Solr version 1.4.1
