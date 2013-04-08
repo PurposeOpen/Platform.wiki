@@ -1,4 +1,5 @@
-These docs were developed on [Linode](http://www.linode.com/).
+The configuration details provided here are to get Purpose Platform running on a production environment.
+These steps where used to setup a production environment running on [Linode](http://www.linode.com/) with: 2 web servers, a load balancer and 1 database server.
 
 ## MySQL server installation steps
 
