@@ -4,6 +4,8 @@ These steps where used to setup a production environment running on [Linode](htt
 ## MySQL server installation steps
 
 ### Install MySQL
+Despite the application has been developed using a database abstraction layer (ActiveRecord), it was only tested with MySql. In particular we are using MySql version 5.5. Below you find generic installation commands.
+
 - `sudo apt-get update && sudo apt-get upgrade`  
 - `sudo apt-get install mysql-server mysql-client`  
 
