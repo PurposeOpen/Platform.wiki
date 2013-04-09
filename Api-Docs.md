@@ -39,4 +39,6 @@
 
 | Resource                                                | Description                                   |
 | ------------------------------------------------------- | --------------------------------------------- |
-| [GET /api/movements/:movement_id/shares/:id/share_counts(.:format)](https://github.com/PurposeOpen/Platform/wiki/Get-Share-Counts)      | Retrieves the shares count for the requested action page  |
+| [GET /api/movements/:movement_id/shares/:id/share_counts(.:format)](https://github.com/PurposeOpen/Platform/wiki/Get-Share-Counts)      | Retrieves the shares count for the requested action page
+  |
+| [POST /api/movements/:movement_id/shares(.:format)](https://github.com/PurposeOpen/Platform/wiki/Create-Share)      | Creates a new share for the requested action page, user and type of share  |
