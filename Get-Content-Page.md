@@ -20,7 +20,7 @@ Accept-Language: "en"
 ## **Example Response**
 200 (OK)<br>
 Content-Type: application/json<br>
-```javascript
+```json
 {"featured_contents":{},
 "id":35729,
 "name":"API testing",
