@@ -51,7 +51,7 @@ member%5Bemail%5D=newmember%40example.com&member_info%5Bfirst_name%5D=John&membe
 ## **Example Response**
 201 (OK)<br>
 Content-Type: application/json<br>
-```javascript
+```json
 {"success":true,
 "next_page_identifier":1234,
 "member_id":1000
