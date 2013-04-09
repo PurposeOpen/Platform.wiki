@@ -2,6 +2,6 @@
 
 ### [Creating and Running a Movement Site Locally on Mac OS X](https://github.com/PurposeOpen/Platform/wiki/Creating-and-Running-a-Movement-Site-Locally-on-Mac-OS-X)
 
-### [Running the Purpose Platform on Ubuntu 12.04 LTS](https://github.com/PurposeOpen/Platform/wiki/Running-the-Purpose-Platform-on-Ubuntu-12.04-LTS)
+### [Running the Purpose Platform on a Production environment on Ubuntu 12.04 LTS](https://github.com/PurposeOpen/Platform/wiki/Running-the-Purpose-Platform-on-a-production-environment-on-Ubuntu-Server-12.04-LTS)
 
 ### [Environment Variables](https://github.com/PurposeOpen/Platform/wiki/Environment-Variables)
