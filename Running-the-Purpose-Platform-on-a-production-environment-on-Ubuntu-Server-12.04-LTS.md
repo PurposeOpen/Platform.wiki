@@ -1,43 +1,6 @@
 The configuration details provided here are to get Purpose Platform running on a production environment.
 These steps where used to setup a production environment running on [Linode](http://www.linode.com/) with: 2 web servers, a load balancer and 1 database server.
 
-
-## Database server installation
-
-Despite the application has been developed using a database abstraction layer (ActiveRecord), it was only tested with MySql. In particular we are using MySql version 5.5. Below you find generic installation commands.
-
-### Install MySQL
-
-- `sudo apt-get update && sudo apt-get upgrade`  
-- `sudo apt-get install mysql-server mysql-client`  
-
-### Configure MySQL to be available for remote TCP connections
-- Edit /etc/mysql/my.cnf and comment out the bind_address setting
-- Execute the following queries:  
-`GRANT ALL ON *.* to root@'%' IDENTIFIED BY '<root password>';`  
-`FLUSH PRIVILEGES;`
-
-
-### Solr
-Solr is a search platform. It is build on Java and can be used in different ways: hosted on tomcat or any other java container or in can also be self-hosted.
-It does not use any database, it manages all the information in an internal file structure.
-
-When working with Ruby on Rails you can use a gem called _Sunspots_ that provides an nice abstraction layer that integrates smoothly with ActiveRecord API. Purpose platform uses Sunspot.
-When you save your models, the information is stored in the database and Solr is notified so it can update its index.
-
-When you search for your models, if you know to use Solr, then you have to add special code for it, if not, the search is performed with the ActiveRecord methods.
-
-Sunspot allows you to run a self-host Solr instance (you don't need to install any java container), so it is totally transparent for the developer. This is fine for a development environment.
-
-When running on a production environment, the self-hosted strategy is not recommended, so you should setup a Solr instance on Tomcat for example. 
-
-To setup a Tomcat-based Solr instance you can follow these instructions: https://github.com/sunspot/sunspot/wiki/Configure-Solr-on-Ubuntu%2C-the-quickest-way
- 
-For Solr-Tomcat instance you will need to add a configuration file for Sunspot: _config/sunspot.yml_ to tell your application where Solr is located (when working on development this file is not need because default settings are used).
-
-Our Linode server is running Solr version 1.4.1.
-
-
 ## Web server installation
 
 Like any other Rails application, the platform can be run on different web servers. We have tested using Nginx and Passenger. Below you will find the detail step to configure your Ubuntu web server from scratch.
@@ -147,6 +110,34 @@ Like any other Rails application, the platform can be run on different web serve
 `@reboot /var/www/platform/cron_runner.sh "clockwork lib/tasks/clock.rb" "/var/www/platform/log/clock.log"`  
 `@reboot QUEUE=default /var/www/platform/cron_runner.sh "rake jobs:work" "/var/www/platform/log/worker.log"`  
 `@reboot QUEUE=list_cutter_blaster /var/www/platform/cron_runner.sh "rake jobs:work" "/var/www/platform/log/list_cutter_blaster.log"`
+
+
+## Database server installation
+
+Despite the application has been developed using a database abstraction layer (ActiveRecord), it was only tested with MySql. In particular we are using MySql version 5.5. Below you find generic installation commands.
+
+### Install MySQL
+
+- `sudo apt-get update && sudo apt-get upgrade`  
+- `sudo apt-get install mysql-server mysql-client`  
+
+### Configure MySQL to be available for remote TCP connections
+- Edit /etc/mysql/my.cnf and comment out the bind_address setting
+- Execute the following queries:  
+`GRANT ALL ON *.* to root@'%' IDENTIFIED BY '<root password>';`  
+`FLUSH PRIVILEGES;`
+
+
+### Solr
+This application uses Solr as search platform through the Sunspot gem.
+
+When running on a production environment, the recommended strategy is setup a Solr instance on Java Container like Tomcat for example, that is what we have done. Our Solr instance is running on the database server.
+
+To setup a Tomcat-based Solr instance you can follow these instructions: https://github.com/sunspot/sunspot/wiki/Configure-Solr-on-Ubuntu%2C-the-quickest-way
+ 
+For Solr-Tomcat instance you will need to add a configuration file for Sunspot: _config/sunspot.yml_ to tell your application where Solr is located (when working on development this file is not need because default settings are used).
+
+Our Linode server is running Solr version 1.4.1.
 
 
 ## Optional components installation
