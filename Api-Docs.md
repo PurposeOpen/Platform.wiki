@@ -29,7 +29,7 @@
   |
 | [GET /api/movements/:movement_id/donations/:id(.:format)](https://github.com/PurposeOpen/Platform/wiki/Get-Donation)      | Returns a Donation with the requested subscription ID 
   |
-| [POST /api/movements/:movement_id/donations/confirm_payment(.:format)](https://github.com/PurposeOpen/Platform/wiki/Get-Donation)      | Marks a donation as confirmed (active)   |
+| [POST /api/movements/:movement_id/donations/confirm_payment(.:format)](https://github.com/PurposeOpen/Platform/wiki/Confirm-Payment)      | Marks a donation as confirmed (active)   |
 
 ## Content Pages
 
