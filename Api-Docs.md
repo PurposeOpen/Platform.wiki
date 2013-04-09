@@ -5,7 +5,9 @@
 
 | Resource                                                | Description                                   | 
 | ------------------------------------------------------- | --------------------------------------------- | 
-| [POST /api/movements/:movement_id/members(.:format)](https://github.com/PurposeOpen/Platform/wiki/Create-New-Member)      | Creates a new member for the movement         |
+| [POST /api/movements/:movement_id/members(.:format)](https://github.com/PurposeOpen/Platform/wiki/Create-New-Member)      | Creates a new member for the movement
+  |
+| [GET /api/movements/:movement_id/members/member_info(.:format)](https://github.com/PurposeOpen/Platform/wiki/Get-Member-Info)      | Returns the requested member's data   |
 
 ## Action Pages
 
