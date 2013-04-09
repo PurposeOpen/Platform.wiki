@@ -104,8 +104,9 @@ Like any other Rails application, the platform can be run on different web serve
 
 
 ### Cron jobs
+The application has some jobs that take care of running background tasks. This jobs are run within a Linux cron. Below you can find the steps to configure the required crons.
 
-- `crontab -e`
+- Run `crontab -e` edit the crons that are started when the server is rebooted
 - Add the following entries:  
 `@reboot /var/www/platform/cron_runner.sh "clockwork lib/tasks/clock.rb" "/var/www/platform/log/clock.log"`  
 `@reboot QUEUE=default /var/www/platform/cron_runner.sh "rake jobs:work" "/var/www/platform/log/worker.log"`  
