@@ -27,6 +27,7 @@
 | ------------------------------------------------------- | --------------------------------------------- | 
 | [POST /api/movements/:movement_id/action_pages/:id/donation_payment_error(.:format)](https://github.com/PurposeOpen/Platform/wiki/Donation-Payment-Error) | Sends a notification email to Platform admins reporting payment error.
   |
+| [GET /api/movements/:movement_id/donations/:id(.:format)](https://github.com/PurposeOpen/Platform/wiki/Get-Donation)      | Returns a Donation with the requested subscription ID   |
 
 ## Content Pages
 
