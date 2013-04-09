@@ -22,7 +22,7 @@ callback=jQuery17102797016181781271_1364302780656&email=john.doe%40example.com
 ## **Example Response**
 200 (OK)<br>
 Content-Type: application/json<br>
-```javascript
+```json
 jQuery17102797016181781271_1364302780656(
 {"member_fields":
 	{
