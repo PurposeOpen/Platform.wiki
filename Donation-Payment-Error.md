@@ -33,7 +33,7 @@ payment_error_data%5Berror_code%5D=1111&payment_error_data%5Bmessage%5D=An error
 ## **Example Response**
 201 (OK)<br>
 Content-Type: application/json<br>
-```javascript
+```json
 {"success":true}
 ```
 
