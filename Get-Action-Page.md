@@ -20,7 +20,7 @@ Accept-Language: "en"
 ## **Example Response**
 200 (OK)<br>
 Content-Type: application/json<br>
-```javascript
+```json
 {
     "facebook_title": "This is the Facebook title",
     "facebook_description": "This is the Facebook description",
