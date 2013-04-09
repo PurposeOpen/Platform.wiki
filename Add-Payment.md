@@ -18,7 +18,9 @@ Adds a new payment for a recurring donation
 ## **Example Request**
 Content-Type: application/x-www-form-urlencoded<br>
 Accept-Language: "en"<br>
+```
 subscription_id=6a3559a376a641949c7dd32baa289645&amount_in_cents=1000&transaction_id=1aa1b2c3dd01234a7111122dddaa0fff&order_number=1e14528519c34386af3f2163693fdba5
+```
 
 ## **Example Response**
 200 (OK)<br>
