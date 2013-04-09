@@ -34,3 +34,9 @@
 | Resource                                                | Description                                   |
 | ------------------------------------------------------- | --------------------------------------------- |
 | [GET /api/movements/:movement_id/activity(.:format)](https://github.com/PurposeOpen/Platform/wiki/Get-Activity-Feed)      | Retrieves the activity feed for the requested Content Module ID <br> if provided, otherwise it retrieves the activity feed for the whole movement  |
+
+## Shares
+
+| Resource                                                | Description                                   |
+| ------------------------------------------------------- | --------------------------------------------- |
+| [GET /api/movements/:movement_id/shares/:id/share_counts(.:format)](https://github.com/PurposeOpen/Platform/wiki/Get-Share-Counts)      | Retrieves the shares count for the requested action page  |
