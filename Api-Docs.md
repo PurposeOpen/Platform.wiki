@@ -13,7 +13,7 @@
 | ------------------------------------------------------- | --------------------------------------------- | 
 | [GET /api/movements/:movement_id/action_pages/:id/member_fields(.:format)](https://github.com/PurposeOpen/Platform/wiki/Get-Member-Fields)      | Retrieves the required or missing member's fields for the requested member (identified by her email)
   |
-| [POST /api/movements/:movement_id/action_pages/:id/take_action(.:format)](https://github.com/PurposeOpen/Platform/wiki/Take-Action)      | Take action on the requested action page's ask module which can be a Petition, Donation, Email Targerts, Join or Unsubscribe.
+| [POST /api/movements/:movement_id/action_pages/:id/take_action(.:format)](https://github.com/PurposeOpen/Platform/wiki/Take-Action)      | Take action on the requested action page's ask module which can be a Petition, Donation, Email Targets, Join or Unsubscribe.
   |
 | [POST /api/movements/:movement_id/action_pages/:id/donation_payment_error(.:format)](https://github.com/PurposeOpen/Platform/wiki/Donation-Payment-Error) | Sends a notification email to Platform admins reporting payment error.
   |
