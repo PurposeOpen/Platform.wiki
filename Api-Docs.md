@@ -1,5 +1,8 @@
 # REST API Resources
 ## Movements
+| Resource                                                | Description                                   | 
+| ------------------------------------------------------- | --------------------------------------------- | 
+| [GET /api/movements/:movement_id(.:format)](https://github.com/PurposeOpen/Platform/wiki/Get-Movement)      | Returns movement and homepage info
 
 ## Members
 
