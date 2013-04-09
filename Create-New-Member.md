@@ -30,7 +30,7 @@ member%5Bemail%5D=newmember%40example.com<br>
 
 201 (Created)<br>
 Content-Type: application/json<br>
-```javascript
+```json
 {"success":true,
 "next_page_identifier":1001,
 "member_id":123,
