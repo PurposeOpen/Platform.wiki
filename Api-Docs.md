@@ -32,6 +32,7 @@
 | [POST /api/movements/:movement_id/donations/confirm_payment(.:format)](https://github.com/PurposeOpen/Platform/wiki/Confirm-Payment)      | Marks a donation as confirmed (active)     
   |
 | [POST /api/movements/:movement_id/donations/add_payment(.:format)](https://github.com/PurposeOpen/Platform/wiki/Add-Payment)      | Adds a new payment for a recurring donation   |
+| [POST /api/movements/:movement_id/donations/handle_failed_payment(.:format)](https://github.com/PurposeOpen/Platform/wiki/Handle-Failed-Payment)      | Processes the failed payment, sending an error notification email to admins   |
 
 ## Content Pages
 
