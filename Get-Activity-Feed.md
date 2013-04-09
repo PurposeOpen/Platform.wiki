@@ -22,7 +22,7 @@ module_id=1234&type=comments
 ## **Example Response**
 200 (OK)<br>
 Content-Type: application/json<br>
-```javascript
+```json
 
 [{
     "id": 1769193,
