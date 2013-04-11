@@ -15,7 +15,9 @@ Returns a Donation with the requested subscription ID
 ## **Example Request**
 Content-Type: application/x-www-form-urlencoded<br>
 Accept-Language: "en"<br>
+```
 subscription_id=1aa1b2c3dd01234a7111122dddaa0fff
+```
 
 ## **Example Response**
 200 (OK)<br>
