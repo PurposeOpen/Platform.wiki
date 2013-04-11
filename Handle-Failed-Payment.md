@@ -20,8 +20,9 @@ Processes the failed payment, sending an error notification email to admins
 ## **Example Request**
 Content-Type: application/x-www-form-urlencoded<br>
 Accept-Language: "en"<br>
+```
 action_page=1234&error_code=10780&message=Invalid Credit Card number&member_email=john.doe%40example.com&reference=ef8211e1-9b50-4263-a143-e97c7237a9be&subscription_id=fdfcc2d6-43a0-4946-bd64-c18361ac5cf5&donation_amount_in_cents=10000
-
+```
 
 ## **Example Response**
 200 (OK)<br>
