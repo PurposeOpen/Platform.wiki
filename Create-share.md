@@ -17,7 +17,9 @@ Creates a new share for the requested action page, user and type of share
 ## **Example Request**
 Content-Type: application/x-www-form-urlencoded<br>
 Accept-Language: "en"<br>
-page_id=1234&share_type=facebook&user_id=100"
+```
+page_id=1234&share_type=facebook&user_id=100
+```
 
 ## **Example Response**
 200 (OK)
