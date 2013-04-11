@@ -17,7 +17,9 @@ Retrieves the required or missing member's fields for the requested member (iden
 
 Content-Type: application/x-www-form-urlencoded<br>
 Accept-Language: "en"<br>
+```
 callback=jQuery17102797016181781271_1364302780656&email=john.doe%40example.com
+```
 
 ## **Example Response**
 200 (OK)<br>
