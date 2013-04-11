@@ -17,7 +17,9 @@ Retrieves the shares count for the requested action page
 
 Content-Type: application/x-www-form-urlencoded<br>
 Accept-Language: "en"<br>
+```
 page_id=1234
+```
 
 ## **Example Response**
 200 (OK)<br>
