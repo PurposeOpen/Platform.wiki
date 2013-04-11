@@ -43,7 +43,7 @@ Accept-Language: "en"
 Petition example:
 
 ```
-member_info%5Bemail%5D=newmember%40example.com&member_info%5Bfirst_name%5D=John&member_info%5Blast_name%5D=Doe&member_info%5Bcountry_iso%5D=us&member_info%5Bpostcode%5D=10011&member_info%5Bmobile_number%5D=5555555&member_info%5Bhome_number%5D=5554444&member_info%5Bsuburb%5D=NY&member_info%5Bstreet_address%5D=5th%20Avenue%201234&action_info%5Bcomment%5D=This%20is%20a%20great%20comment
+member_info[email]=newmember%40example.com&member_info[first_name]=john&member_info[last_name]=doe&member_info[country_iso]=us&member_info[postcode]=10011&member_info[mobile_number]=5555555&member_info[home_number]=5554444&member_info[suburb]=ny&member_info[street_address]=5th avenue 1234&action_info[comment]=this is a great comment
 ```
 
 Donation example:
