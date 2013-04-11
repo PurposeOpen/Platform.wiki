@@ -48,7 +48,7 @@ member_info[email]=newmember%40example.com&member_info[first_name]=john&member_i
 
 Donation example:
 ```
-member_info%5Bemail%5D=newmember%40example.com&member_info%5Bfirst_name%5D=John&member_info%5Blast_name%5D=Doe&member_info%5Bcountry_iso%5D=us&member_info%5Bpostcode%5D=10011&member_info%5Bmobile_number%5D=5555555&member_info%5Bhome_number%5D=5554444&member_info%5Bsuburb%5D=NY&member_info%5Bstreet_address%5D=5th Avenue 1234&action_info%5Bcurrency%5D=usd&action_info%5Bamount%5D=1000&action_info%5Bpayment_method%5D=credit_card&action_info%5Border_id%5D=1234-12345-1234-12345&action_info%5Btransaction_id%5D=6789-67890-6789-67890&action_info%5Bconfirmed%5D=true&action_info%5Bfrequency%5D=one_off
+member_info[email]=newmember@example.com&member_info[first_name]=John&member_info[last_name]=Doe&member_info[country_iso]=us&member_info[postcode]=10011&member_info[mobile_number]=5555555&member_info[home_number]=5554444&member_info[suburb]=NY&member_info[street_address]=5th Avenue 1234&action_info[currency]=usd&action_info[amount]=1000&action_info[payment_method]=credit_card&action_info[order_id]=1234-12345-1234-12345&action_info[transaction_id]=6789-67890-6789-67890&action_info[confirmed]=true&action_info[frequency]=one_off
 ```
 
 ## **Example Response**
