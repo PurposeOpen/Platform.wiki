@@ -1,3 +1,5 @@
+### [Running the Purpose Platform using Vagrant](Running-the-Purpose-Platform-Locally-using-Vagrant)
+
 ### [Running the Purpose Platform Locally on Mac OS X](https://github.com/PurposeOpen/Platform/wiki/Running-the-Purpose-Platform-Locally-on-Mac-OS-X)
 
 ### [Creating and Running a Movement Site Locally on Mac OS X](https://github.com/PurposeOpen/Platform/wiki/Creating-and-Running-a-Movement-Site-Locally-on-Mac-OS-X)
