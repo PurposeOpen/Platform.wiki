@@ -4,7 +4,7 @@ To use:
 - Install [VirtualBox](http://virtualbox.org) and [vagrant](http://vagrantup.com). 
 - In the directory you've cloned Platform run
 
-    vagrant up  (...wait while stuff happens...)
+    `vagrant up  (...wait while stuff happens...)`
     vagrant ssh
     cd /platform
     foreman start -f Platform.dev
