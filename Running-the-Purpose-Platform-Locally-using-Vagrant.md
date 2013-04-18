@@ -3,10 +3,12 @@ Running Purpose Platform using [Vagrant](http://vagrantup.com) gives a consisten
 To use:
 - Install [VirtualBox](http://virtualbox.org) and [vagrant](http://vagrantup.com). 
 - In the directory you've cloned Platform run
+
     vagrant up  (...wait while stuff happens...)
     vagrant ssh
     cd /platform
     foreman start -f Platform.dev
+
 - Visit `localhost:5000` in your web browser.
 
 If you want custom configuration in your `.env`, create a file called `env.local` with that configuration. It will be merged into the default configuration.
