@@ -4,4 +4,6 @@ O MeuRio é um **movimento democrático** e **apartidário**, que usa ferramenta
 ## [Pressure Cooker](https://github.com/meurio/panela-de-pressao)
 Panela de pressão é uma ferramenta para que movimentos sociais e pessoas possam criar suas próprias campanhas de pressão popular.
 
+## [Other Meu Rio Projects](https://github.com/meurio)
+
 ## [CrowdRing](https://github.com/therules/CrowdRing)
