@@ -27,7 +27,6 @@ movement app
 **MOVEMENT-SLUG_TARGET_EMAIL_PASSWORD**  
 **MOVEMENT-SLUG_TARGET_EMAIL_USERNAME**
 - Sendgrid credentials for account used for 'target decision-maker' petition emails.
-movement app
 
 **JOIN_EMAIL_TO**=no-reply@yourdomain.com
 - email address to send the api request to sendgrid with. It does not matter what you put here, it is only used to make the request to sendgrid. The recipient of the email is the user's email address.
