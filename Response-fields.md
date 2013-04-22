@@ -23,3 +23,14 @@
 | **title** | Featured content title text.<br>_Note:_ Might contain unescaped HTML |
 | **url** | Absolute or relative URL associated with the featured content |
 | **date** | `deprecated` |
+
+### Social Accounts ###
+
+| Field | Description |
+|-------|-------------|
+| **facebook** | Movement's Facebook page URL |
+| **flickr** | Movement's Flickr page URL |
+| **orkut** | Movement's Orkut page URL |
+| **tumblr** | Movement's Tumblr page URL |
+| **twitter** | Movement's Twitter page URL |
+| **youtube** | Movement's YouTube page URL |
