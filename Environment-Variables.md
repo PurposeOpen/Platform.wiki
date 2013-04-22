@@ -1,4 +1,4 @@
-## Running Locally
+## Minimum Requirements
 The environment variables below are required in order to run the movement on Purpose Platform locally. A common practice is to put them in a .env file with 'export' commands, such as `export MOVEMENT_ID=movement_slug`. Source the .env file before starting the server, or just start the server with foreman which loads .env by default.
 
 ### Purpose Platform
@@ -9,7 +9,8 @@ movement app
 
 **MOVEMENT_ID**=movement_slug  
 **MOVEMENT_NAME**=movement_slug  
-**PLATFORM_BASE_URI**=http://localhost:5000/api/
+**JOIN_EMAIL_TO**=no-reply@yourdomain.com
+- email address to send the api request to sendgrid with. It does not matter what you put here, it is only used to make the request to sendgrid. The recipient of the email is the user's email address.
 
 ## Running on a Remote Server
 
