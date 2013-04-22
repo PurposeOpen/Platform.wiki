@@ -9,10 +9,8 @@ movement app
 
 **MOVEMENT_ID**=movement_slug  
 **MOVEMENT_NAME**=movement_slug  
-**JOIN_EMAIL_TO**=no-reply@yourdomain.com
-- email address to send the api request to sendgrid with. It does not matter what you put here, it is only used to make the request to sendgrid. The recipient of the email is the user's email address.
 
-## Running on a Remote Server
+## Sending Emails
 
 ### Purpose Platform
 
@@ -31,7 +29,8 @@ movement app
 - Sendgrid credentials for account used for 'target decision-maker' petition emails.
 movement app
 
-The same environment variables required to run locally are the minimal set required for a remote server.
+**JOIN_EMAIL_TO**=no-reply@yourdomain.com
+- email address to send the api request to sendgrid with. It does not matter what you put here, it is only used to make the request to sendgrid. The recipient of the email is the user's email address.
 
 ## Optional Environment Variables for Running Locally and on a Remote Server
 
