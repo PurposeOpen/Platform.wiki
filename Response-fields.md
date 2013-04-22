@@ -34,3 +34,34 @@
 | **tumblr** | Movement's Tumblr page URL |
 | **twitter** | Movement's Twitter page URL |
 | **youtube** | Movement's YouTube page URL |
+
+### Member ###
+
+| Field | Description |
+|-------|-------------|
+| **id** | Member's internal ID |
+| **email** | Member's email address |
+| **first_name** | Member's first name |
+| **last_name** | Member's last name |
+| **is_admin** | Boolean value indicating if user is administrator |
+| **is_member** | Boolean value indicating if user is a regular movement's member |
+| **is_volunteer** | `deprecated` |
+| **join_email_sent** | Boolean value indicating if Join email was already sent to member |
+| **language_id** | Member's preferred language internal ID |
+| **movement_id** | Movement to which the user belongs internal ID  |
+| **name_safe** | Boolean indicating if member's name has been analyzed for profanities |
+| **permanently_unsubscribed** | Boolean indicating if member has been permanently unsubscribed and should not receive new emails |
+| **random** | Random number `internal use` |
+| **source** | Source from where member was created (i.e.: movement site, data migration, etc) |
+| **country_iso** | Member's country ISO code |
+| **postcode** | Member's ZIP/Postcode |
+| **state** | Member's state name |
+| **street_address** | Member's street address |
+| **suburb** | Member's suburb |
+| **home_number** | Member's home phone number |
+| **mobile_number** | Member's mobile phone number |
+| **created_at** | Member's creation date |
+| **created_by** | Admin user who created the user |
+| **updated_at** | Member's last update date |
+| **updated_by** | Admin user who last updated the user |
+| **deleted_at** | Member's deletion date |
