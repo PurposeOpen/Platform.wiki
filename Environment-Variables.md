@@ -65,7 +65,7 @@ If you are using [asset_sync](https://github.com/rumblelabs/asset_sync), there a
 **READONLY_DATABASE_URL**
 - Database url to use for list cutting and blasting, in order to move the query load off of the main database.
 
-### movement app
+### Movement app
 
 If you are using [asset_sync](https://github.com/rumblelabs/asset_sync), there are several env variables that need to be set up.
 
