@@ -7,8 +7,8 @@ PLATFORM_BASE_URI=http://localhost:5000/api
 - Used to spin up a movement server from a cucumber scenario.
 movement app
 
-MOVEMENT_ID=movement_slug
-MOVEMENT_NAME=movement_slug
+MOVEMENT_ID=movement_slug  
+MOVEMENT_NAME=movement_slug  
 PLATFORM_BASE_URI=http://localhost:5000/api/
 
 ## Running on a Remote Server
