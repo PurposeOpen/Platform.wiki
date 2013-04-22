@@ -4,6 +4,8 @@ The releases on the 'release' branch are tagged with version numbers prefixed wi
 
 Stable releases are on the master branch, and are tagged with version numbers prefixed with 'v'. For example 'v0.8.0'.
 
+The latest code is on the 'develop' branch and is the least stable.
+
 The versioning scheme digits represent:  
 [major release].[minor release].[bug fix release]
 
