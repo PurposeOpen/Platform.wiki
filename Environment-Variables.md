@@ -19,13 +19,13 @@ SENDGRID_PASSWORD
 SENDGRID_USERNAME
 - Credentials for sendgrid account used for sending platform admin administration emails (admin creation/password change).
 
-MOVEMENT-SLUG_BLAST_EMAIL_DOMAIN
-MOVEMENT-SLUG_BLAST_EMAIL_PASSWORD
+MOVEMENT-SLUG_BLAST_EMAIL_DOMAIN  
+MOVEMENT-SLUG_BLAST_EMAIL_PASSWORD  
 MOVEMENT-SLUG_BLAST_EMAIL_USERNAME
 - Sendgrid credentials for account used for blasting.
 
-MOVEMENT-SLUG_TARGET_EMAIL_DOMAIN
-MOVEMENT-SLUG_TARGET_EMAIL_PASSWORD
+MOVEMENT-SLUG_TARGET_EMAIL_DOMAIN  
+MOVEMENT-SLUG_TARGET_EMAIL_PASSWORD  
 MOVEMENT-SLUG_TARGET_EMAIL_USERNAME
 - Sendgrid credentials for account used for 'target decision-maker' petition emails.
 movement app
