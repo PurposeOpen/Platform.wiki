@@ -3,7 +3,7 @@ We'd love to have your contributions to the Purpose Platform. Your code will hel
 ### [Style Guide](https://github.com/PurposeOpen/Platform/wiki/Style-Guide)
 
 ### Branching Model
-The branching model is based on one [described](http://nvie.com/posts/a-successful-git-branching-model/) by [nvie](http://nvie.com/about/). One difference is that we have one long-running 'release' branch. More info on releases can be found [here](https://github.com/PurposeOpen/Platform/wiki/Versioning).
+The branching model is based on one [described](http://nvie.com/posts/a-successful-git-branching-model/) by [nvie](http://nvie.com/about/). Instead of a branch for each release, we have one long-running 'release' branch. More info on releases can be found [here](https://github.com/PurposeOpen/Platform/wiki/Versioning).
 
 ![branching model](https://purpose-platform.s3.amazonaws.com/github.wiki.images/platform_branching_model.png)
 
