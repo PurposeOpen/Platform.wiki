@@ -7,3 +7,5 @@
 ### [Running the Purpose Platform on a Production environment on Ubuntu 12.04 LTS](https://github.com/PurposeOpen/Platform/wiki/Running-the-Purpose-Platform-on-a-production-environment-on-Ubuntu-Server-12.04-LTS)
 
 ### [Environment Variables](https://github.com/PurposeOpen/Platform/wiki/Environment-Variables)
+
+### [Versioning](https://github.com/PurposeOpen/Platform/wiki/Versioning)
