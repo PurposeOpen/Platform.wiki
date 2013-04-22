@@ -15,10 +15,22 @@ Creates a new Member on Platform for given movement id
 | member[country_iso] <br>`Optional` | New Member Country ISO Code              |
 | member[postcode] <br>`Optional` | New Member Postal Code Address              |
 
-## **Status Code**
+## Response
+
+### **Status Code**
 
 `201` if Successful <br>
 `422` if Failed
+
+### **Content**
+
+| Field | Description |
+|---------------|------------------------|
+| **success** | Boolean value indicating if member creation succedeed or not |
+| **next_page_identifier** | Slug of the page to redirect users after member's creation |
+| **member_id** | Created member's internal ID |
+| **errors** | Array of error messages (if `success=false`) |
+| **_Member's fields_**<br>i.e.: first_name, last_name, email, etc. | See [Member](https://github.com/PurposeOpen/Platform/wiki/Response-fields#member) |
 
 ## **Example Request**
 
