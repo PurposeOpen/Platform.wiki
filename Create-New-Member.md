@@ -71,7 +71,6 @@ Content-Type: application/json<br>
  "state":null,
  "street_address":null,
  "suburb":null,
- "tags":"",
  "updated_at":"2013-02-22T16:43:25Z",
  "updated_by":null,
  "success":true,
