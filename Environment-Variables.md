@@ -5,10 +5,14 @@ The environment variables below are required in order to run the movement on Pur
 
 **PLATFORM_BASE_URI**=http://localhost:5000/api
 - Used to spin up a movement server from a cucumber scenario.
-movement app
+
+### Movement app
+
+**PLATFORM_BASE_URI**=http://localhost:5000/api
+- api endpoint
 
 **MOVEMENT_ID**=movement_slug  
-**MOVEMENT_NAME**=movement_slug  
+**MOVEMENT_NAME**=movement_slug
 
 ## Sending Emails
 
