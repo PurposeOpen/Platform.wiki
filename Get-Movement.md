@@ -5,10 +5,28 @@ Returns movement and homepage info
 | ------------------ | ------------- |
 | movement_id  <br>`Mandatory`  | |
 
-## **Status Code**
+## Response
+
+### **Status Code**
 
 `200` If Successful <br>
 `404` If Not Found
+
+### **Content**
+
+| Field | Description |
+|---------------|------------------------|
+| **languages** | Collection of supported languages. See [Language](https://github.com/PurposeOpen/Platform/wiki/_preview#language) |
+| **recommended_languages_to_display** | Collection of suggested languages to display on site. See [Language](https://github.com/PurposeOpen/Platform/wiki/_preview#language) |
+| **banner_text** | Homepage's Counter Text |
+| **featured_contents** | Carousel and FeaturedActions collections. See [Featured Content](https://github.com/PurposeOpen/Platform/wiki/_preview#featured-content) |
+| **banner_image** | Logo image URL |
+| **join_headline** | Headline text |
+| **join_message** | Join text |
+| **follow_links** | Social accounts. See [Social Accounts](https://github.com/PurposeOpen/Platform/wiki/_preview#social-accounts) |
+| **header_navbar** | Header navigation content.<br>_Note:_ Contains unescaped HTML |
+| **footer_navbar** | Footer navigation content.<br>_Note:_ Contains unescaped HTML |
+
 
 ## **Example Request**
 
