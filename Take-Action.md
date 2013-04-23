@@ -29,11 +29,20 @@ Take action on the requested action page's ask module which can be a Petition, D
 | action_info[subject]<br>`Email Targets`<br>`Optional` | Email Targets Subject |
 | action_info[body]<br>`Email Targets`<br>`Optional` |  Email Targets Body|
 
+## Response
 
-## **Status Code**
+### **Status Code**
 
 `201` if Successful <br>
 `500` If an error occur
+
+### **Content**
+
+| Field | Description |
+| ------------------ | ------------- |
+| **success** |  |
+| **next_page_identifier** |  |
+| **"** |  |
 
 ## **Example Request**
 
