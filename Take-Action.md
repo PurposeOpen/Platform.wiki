@@ -42,7 +42,7 @@ Take action on the requested action page's ask module which can be a Petition, D
 | ------------------ | ------------- |
 | **success** |  |
 | **next_page_identifier** |  |
-| **"** |  |
+| **member_id** |  |
 
 ## **Example Request**
 
