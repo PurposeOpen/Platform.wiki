@@ -14,6 +14,9 @@ Creates a new share for the requested action page, user and type of share
 `200` if Successful<br>
 `400` If share data is invalid"
 
+## **Content**
+N/A
+
 ## **Example Request**
 Content-Type: application/x-www-form-urlencoded<br>
 Accept-Language: "en"<br>
