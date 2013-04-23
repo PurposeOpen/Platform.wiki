@@ -18,7 +18,7 @@ Sends a notification email to Platform Administrator reporting payment error.
 | member_info[language_iso] <br>`Optional` |  Member language iso used on failed transaction |
 | member_info[reference] <br>`Optional` | Member reference used on failed transaction  |
 
-## Response
+### Response
 
 ## **Status Code**
 
