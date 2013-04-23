@@ -115,22 +115,22 @@
 | Field | Description |
 |-------|-------------|
 | **action_sequence_id** |  |
-| **alternate_key** |  |
+| **alternate_key** | Action Page Alternate Identifier |
 | **content_page_collection_id** |  |
-| **created_at** |  |
-| **created_by** |  |
+| **created_at** | Action Page creation date |
+| **created_by** | Action Page User Name created by |
 | **crowdring_campaign_name** |  |
-| **deleted_at** |  |
-| **id** |  |
-| **live_page_id** |  |
-| **movement_id** |  |
-| **name** |  |
+| **deleted_at** | Action Page deletion date |
+| **id** | Action page identifier |
+| **live_page_id** | Action page live identifier |
+| **movement_id** | Movement identifier related to current action page |
+| **name** |  Action Page Name|
 | **paginate_main_content** |  |
 | **position** |  |
 | **required_user_details** | See [Member Required Fields](https://github.com/PurposeOpen/Platform/wiki/Response-fields#member-required-fields)  |
-| **slug** |  |
-| **updated_at** |  |
-| **updated_by** |  |
-| **views** |  |
+| **slug** | Action Page slug |
+| **updated_at** | Action page updated date |
+| **updated_by** | User Name created by |
+| **views** | Number of time viewed by users |
 
 
