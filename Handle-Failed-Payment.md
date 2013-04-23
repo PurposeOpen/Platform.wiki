@@ -23,7 +23,7 @@ Processes the failed payment, sending an error notification email to Administrat
 
 | Field | Description |
 | ------------------ | ------------- |
-| success | true if error processing went OK false otherwise. |
+| **success** | true if error processing went OK false otherwise. |
 
 ## **Example Request**
 Content-Type: application/x-www-form-urlencoded<br>
@@ -37,8 +37,7 @@ action_page=1234&error_code=10780&message=Invalid Credit Card number&member_emai
 Content-Type: application/json
 
 ```json
-{"success": true
-}
+{"success": true}
 ```
 
 [back](https://github.com/PurposeOpen/Platform/wiki/API-Docs)
