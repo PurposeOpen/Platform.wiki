@@ -8,13 +8,13 @@ Retrieves the activity feed for the requested Content Module ID if provided, oth
 | module_id<br>`Optional`      | Module Id for which we want to retrieve the Activity Feed              |
 | type<br>`Optional`      | Activity Type, must be either 'comments' or empty / not sent. If ''comments'', retrieves only user activities which contain a comment |
 
-### Response
+## Response
 
-## **Status Code**
+### **Status Code**
 
 `200` if Successful 
 
-## **Content**
+### **Content**
 
 | Field | Description |
 | ------------------ | ------------- |
