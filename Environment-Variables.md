@@ -35,6 +35,12 @@ The environment variables below are required in order to run the movement on Pur
 **JOIN_EMAIL_TO**=no-reply@yourdomain.com
 - email address to send the api request to sendgrid with. It does not matter what you put here, it is only used to make the request to sendgrid. The recipient of the email is the user's email address.
 
+**ENABLE_UNFILTERED_BLASTING**=(true/false)
+- Toggles whether blasting to users with any email domain is enabled. If unset or set to false, blasts only go to emails with domains specified in the WHITELISTED_EMAIL_TEST_DOMAINS environment variable.
+
+**WHITELISTED_EMAIL_TEST_DOMAINS**=(example.com,sample.com)
+- Email domains that can be blasted in a non-production environment. Used to ensure that only members of the dev team are included in blasts in the staging environment.
+
 ## Optional Environment Variables for Running Locally and on a Remote Server
 
 ### Purpose Platform
@@ -58,12 +64,6 @@ If you are using [asset_sync](https://github.com/rumblelabs/asset_sync), there a
 
 **ENABLE_DONATION_TYPES**=(true/false)
 - Feature toggle for creating 501C3 and 501C4 donations.
-
-**WHITELISTED_EMAIL_TEST_DOMAINS**=(example.com,sample.com)
-- Email domains that can be blasted in a non-production environment. Used to ensure that only members of the dev team are included in blasts in the staging environment.
-
-**ENABLE_UNFILTERED_BLASTING**=(true/false)
-- Toggles whether blasting to users with any email domain is enabled. If set to false, blasts only go to emails with domains specified in the WHITELISTED_EMAIL_TEST_DOMAINS environment variable.
 
 **READONLY_DATABASE_URL**
 - Database url to use for list cutting and blasting, in order to move the query load off of the main database.
