@@ -7,10 +7,32 @@ Gets the preview of the Action Page with the requested ID
 | id  <br>`Mandatory`      | Requested Action Page Id Preview|
 
 
-## **Status Code**
+## Response
 
-`200` if Successful <br>
-`404` Not Found
+### **Status Code**
+
+`200` If Successful <br>
+`404` If Not Found<br>
+
+### **Content**
+
+| Field | Description |
+| ------------------ | ------------- |
+| **id** | Action page identifier |
+| **name** | Action page name |
+| **type** | Action page type |
+| **is_join_page** | Flag that mark an action page as a join oage |
+| **member_count** | Action page member count |
+| **facebook_title** | Action page title to display on Facebook|
+| **facebook_description** | Action page description to display on Facebook |
+| **facebook_image_url** | Action page image url to display on Facebook |
+| **actions_taken_count** | Users action taken count|
+| **shares** | User shares count |
+| **_Headers Content Modules Field's_**<br>i.e.: alternate_key, content, created_at, etc.  |  See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)               |
+| **_Main Content Modules Field's_**<br>i.e.: alternate_key, content, created_at, etc.  |  See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)               |
+| **_SideBar Content Modules Field's_**<br>i.e.: alternate_key, content, created_at, etc.  |  See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)               |
+| **_Footer Content Modules Field's_**<br>i.e.: alternate_key, content, created_at, etc.  |  See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)               |
+
 
 ## **Example Request**
 
