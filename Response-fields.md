@@ -71,12 +71,12 @@
 
 | Field | Description |
 |-------|-------------|
-| **id** | |
-| **html** | |
-| **timestamp** | |
-| **timestamp_in_words** | |
-| **first_name** | |
-| **last_name** | |
-| **country_iso** | |
-| **country** | |
+| **id** | Feed Id |
+| **html** | Activity HTML content |
+| **timestamp** | Activity Creation Date|
+| **timestamp_in_words** | Activity Creation Formatted Date |
+| **first_name** | User first name |
+| **last_name** | User last name |
+| **country_iso** | User country iso |
+| **country** | User country |
 
