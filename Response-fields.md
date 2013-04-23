@@ -80,3 +80,21 @@
 | **country_iso** | User country iso |
 | **country** | User country |
 
+### Content Module ###
+
+| Field | Description |
+|-------|-------------|
+| **alternate_key** |  |
+| **content** |  |
+| **created_at** |  |
+| **id** |  |
+| **language_id** |  |
+| **id** |  |
+| **live_content_module_id** |  |
+| **options** |  |
+| **public_activity_stream_template** |  |
+| **title** |  |
+| **updated_at** |  |
+| **type** |  |
+
+
