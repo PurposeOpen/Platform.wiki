@@ -40,9 +40,9 @@ Take action on the requested action page's ask module which can be a Petition, D
 
 | Field | Description |
 | ------------------ | ------------- |
-| **success** |  |
-| **next_page_identifier** |  |
-| **member_id** |  |
+| **success** | True is operation went OK, false otherwise |
+| **next_page_identifier** | Next Action Page identifier on workflow |
+| **member_id** | Member identifier |
 
 ## **Example Request**
 
