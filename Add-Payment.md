@@ -10,10 +10,19 @@ Adds a new payment for a recurring donation
 | amount_in_cents<br>`Mandatory`      |  |
 | order_number<br>`Mandatory`      |  |
 
+## Response
+
 ## **Status Code**
 
 `200` if Successful<br>
 `404` if Donation Not Found
+
+## **Content**
+
+| Field | Description |
+| ------------------ | ------------- |
+| success | true if error processing went OK false otherwise. |
+
 
 ## **Example Request**
 Content-Type: application/x-www-form-urlencoded<br>
