@@ -90,7 +90,7 @@
 | **id** | Content Module Identifier  |
 | **language_id** |  Content Module Language Identifier |
 | **live_content_module_id** | Content Module Live Identifier |
-| **options** | Content Module Options Hash, ex: **_{"button_text":"ACT NOW","petition_statement":"I believe our generation can build a world without slavery.&nbsp;<br /><br />A world where it is unthinkable for one human being to be treated like someone else&rsquo;s property.&nbsp;<br /><br />A world where those who steal other peoples&rsquo; freedoms are brought to justice.&nbsp;<br /><br />A world where everyone can walk free.&nbsp;<br /><br />I commit to mobilise governments, businesses and communities to end modern slavery.","signatures_goal":999987,"thermometer_threshold":100,"comments_enabled":"1","comment_label":"Comment:","comment_text":"This is the pre-populated comment text...","disabled_title":"foo","disabled_content":"bar","active":"true"}**_  |
+| **options** | Content Module Options Hash, ex: **_{"button_text":"ACT NOW","petition_statement":"lorep ip sum...",<br>"signatures_goal":999987,"thermometer_threshold":100,"comments_enabled":"1",<br>"comment_label":"Comment:","comment_text":"This is the pre-populated comment text...","disabled_title":"foo",<br>"disabled_content":"bar","active":"true"}**_  |
 | **public_activity_stream_template** | Template with place-holders to record the users activity events on current Module  |
 | **title** | Content Module Title |
 | **updated_at** | Content Module Updated Date |
