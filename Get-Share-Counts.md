@@ -19,9 +19,9 @@ Retrieves the shares count for the requested action page
 
 | Field              | Description   |
 | ------------------ | ------------- |
-| facebook           | Facebook shares count             |
-| twitter            | Twitter shares count              |
-| email              | Email to a Friend shares count    |
+| **facebook**           | Facebook shares count             |
+| **twitter**            | Twitter shares count              |
+| **email**              | Email to a Friend shares count    |
 
 ## **Example Request**
 
