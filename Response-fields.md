@@ -65,3 +65,18 @@
 | **updated_at** | Member's last update date |
 | **updated_by** | Admin user who last updated the user |
 | **deleted_at** | Member's deletion date |
+
+
+### Feed ###
+
+| Field | Description |
+|-------|-------------|
+| **id** | |
+| **html** | |
+| **timestamp** | |
+| **timestamp_in_words** | |
+| **first_name** | |
+| **last_name** | |
+| **country_iso** | |
+| **country** | |
+
