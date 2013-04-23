@@ -7,14 +7,14 @@ Returns a Donation with the requested subscription ID
 | movement_id<br>`Mandatory`      | Movement Identifier Related to current Donation |
 | subscription_id<br>`Mandatory`      | Subscription ID |
 
-### Response
+## Response
 
-## **Status Code**
+### **Status Code**
 
 `200` if Successful<br>
 `404` if Not Found
 
-## **Content**
+### **Content**
 
 | Field | Description |
 | ------------------ | ------------- |
