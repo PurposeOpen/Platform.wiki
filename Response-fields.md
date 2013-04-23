@@ -72,7 +72,7 @@
 | Field | Description |
 |-------|-------------|
 | **id** | Activity Id |
-| **html** | Activity HTML content |
+| **html** | Activity HTML content, its depends on User Activity Type: if Activity Type = 'Subscribed' then retrieves Ask Module HTML content, else if Activity Type ='ActionTaken' then retrieves Content Module HTML content, else if Activity Type = 'EmailClicked' then returns "#{member_name} Member clicked a link in the #{email.name} email.", else if Activity Type = 'EmailViewed' then returns "#{member_name} Member opened the #{email.name} email." , else if Activity Type = 'Unsubscribed' then returns "#{member_name} Member unsuscribed from #{email.name}!" |
 | **timestamp** | Activity Creation Date|
 | **timestamp_in_words** | Activity Creation Formatted Date |
 | **first_name** | User first name |
