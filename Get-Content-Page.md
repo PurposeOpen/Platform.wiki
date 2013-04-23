@@ -18,7 +18,13 @@ Gets the Content Page with the requested ID
 
 | Field              | Description   |
 | ------------------ | ------------- |
-| | |
+| Id                 | Content Page Identifier              |
+| Name               | Content Page Name              |
+| Type               | Content Page Type              |
+| Featured Contents  | Content Page Featured Content              |
+| **_Headers Content Modules Field's_**  |  See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)               |
+| **_Main Content Modules Field's_**  | See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)               |
+| **_SideBar Content Modules Field's_**  | See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)              |
 
 ## **Example Request**
 
