@@ -71,7 +71,7 @@
 
 | Field | Description |
 |-------|-------------|
-| **id** | Feed Id |
+| **id** | Activity Id |
 | **html** | Activity HTML content |
 | **timestamp** | Activity Creation Date|
 | **timestamp_in_words** | Activity Creation Formatted Date |
