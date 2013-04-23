@@ -127,7 +127,7 @@
 | **name** |  Action page Name|
 | **paginate_main_content** | Flag to indicate if main action page content should be paginated or not |
 | **position** | Action page position |
-| **required_user_details** | See [Member Required Fields](https://github.com/PurposeOpen/Platform/wiki/Response-fields#member-required-fields)  |
+| **_required_user_details_** | See [Member Required Fields](https://github.com/PurposeOpen/Platform/wiki/Response-fields#member-required-fields)  |
 | **slug** | Action Page slug |
 | **updated_at** | Action page updated date |
 | **updated_by** | User Name created by |
