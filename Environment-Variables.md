@@ -25,12 +25,12 @@ The environment variables below are required in order to run the movement on Pur
 **MOVEMENT-SLUG_BLAST_EMAIL_DOMAIN**  
 **MOVEMENT-SLUG_BLAST_EMAIL_PASSWORD**  
 **MOVEMENT-SLUG_BLAST_EMAIL_USERNAME**
-- Sendgrid credentials for account used for blasting.
+- Sendgrid credentials for account used for blasting. MOVEMENT-SLUG is the name of the movement in uppercase with all spaces removed. For example 'Test Movement' becomes 'TESTMOVEMENT'.
 
 **MOVEMENT-SLUG_TARGET_EMAIL_DOMAIN**  
 **MOVEMENT-SLUG_TARGET_EMAIL_PASSWORD**  
 **MOVEMENT-SLUG_TARGET_EMAIL_USERNAME**
-- Sendgrid credentials for account used for 'target decision-maker' petition emails.
+- Sendgrid credentials for account used for 'target decision-maker' petition emails. MOVEMENT-SLUG is the name of the movement in uppercase with all spaces removed. For example 'Test Movement' becomes 'TESTMOVEMENT'.
 
 **JOIN_EMAIL_TO**=no-reply@yourdomain.com
 - email address to send the api request to sendgrid with. It does not matter what you put here, it is only used to make the request to sendgrid. The recipient of the email is the user's email address.
