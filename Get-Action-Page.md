@@ -6,12 +6,34 @@ Gets the Action Page with the requested ID
 | movement_id  <br>`Mandatory`  | Movement Id for which we want to request the Action Page |
 | id  <br>`Mandatory`      | Requested Action Page Id |
 
+## Response
 
-## **Status Code**
+### **Status Code**
 
 `200` If Successful <br>
 `406` If Action Page is not enabled for requested language<br>
 `404` If Not Found<br>
+
+### **Content**
+
+| Field | Description |
+| ------------------ | ------------- |
+| **id** | Action page identifier |
+| **name** | Action page name |
+| **type** | Action page type |
+| **is_join_page** | Flag that mark an action page as a join oage |
+| **member_count** | Action page member count |
+| **facebook_title** | Action page title to display on Facebook|
+| **facebook_description** | Action page description to display on Facebook |
+| **facebook_image_url** | |
+| **actions_taken_count** | Users action taken count|
+| **shares** | User shares count |
+| **facebook_image_url** | Action page image url to display on Facebook |
+| **_Headers Content Modules Field's_**<br>i.e.: alternate_key, content, created_at, etc.  |  See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)               |
+| **_Main Content Modules Field's_**<br>i.e.: alternate_key, content, created_at, etc.  |  See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)               |
+| **_SideBar Content Modules Field's_**<br>i.e.: alternate_key, content, created_at, etc.  |  See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)               |
+| **_Footer Content Modules Field's_**<br>i.e.: alternate_key, content, created_at, etc.  |  See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)               |
+
 
 ## **Example Request**
 
