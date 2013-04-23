@@ -46,7 +46,7 @@ Take action on the requested action page's ask module which can be a Petition, D
 
 ## **Example Request**
 
-Content-Type: application/x-www-form-urlencoded
+Content-Type: application/x-www-form-urlencoded<br>
 Accept-Language: "en"
 
 Petition example:
