@@ -4,13 +4,47 @@ Returns a Donation with the requested subscription ID
 
 | Parameters         |               |
 | ------------------ | ------------- |
-| movement_id<br>`Mandatory`      | Movement ID |
+| movement_id<br>`Mandatory`      | Movement Identifier Related to current Donation |
 | subscription_id<br>`Mandatory`      | Subscription ID |
+
+## Response
 
 ## **Status Code**
 
 `200` if Successful<br>
 `404` if Not Found
+
+## **Content**
+
+| Field | Description |
+| ------------------ | ------------- |
+| active ||
+| amount_in_cents ||
+| amount_in_dollar_cents ||
+| content_module_id ||
+| created_at ||
+| currency ||
+| dismissed_at ||
+| email_id ||
+| flagged_because ||
+| flagged_since ||
+| frequency ||
+| id ||
+| identifier ||
+| last_donated_at ||
+| last_tried_at ||
+| order_id ||
+| page_id ||
+| payment_method ||
+| receipt_frequency ||
+| recurring_trigger_id ||
+| subscription_amount ||
+| subscription_id ||
+| transaction_id ||
+| updated_at ||
+| user_id ||
+| user ||
+| action_page ||
 
 ## **Example Request**
 Content-Type: application/x-www-form-urlencoded<br>
