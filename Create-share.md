@@ -9,14 +9,14 @@ Creates a new share for the requested action page, user and type of share
 | user_id<br>`Mandatory`      | User ID for which we want to create the share              |
 | share_type<br>`Mandatory`      | One of the following: 'facebook', 'twitter' or 'email'              |
 
-### Response
+## Response
 
-## **Status Code**
+### **Status Code**
 
 `200` if Successful<br>
 `400` If share data is invalid"
 
-## **Content**
+### **Content**
 N/A
 
 ## **Example Request**
