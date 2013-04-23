@@ -1,6 +1,6 @@
 **POST /api/movements/:movement_id/action_pages/:id/donation_payment_error(.:format)**
 
-Sends a notification email to Platform admins reporting payment error.
+Sends a notification email to Platform Administrator reporting payment error.
 
 | Parameters         |               |
 | ------------------ | ------------- |
@@ -18,10 +18,17 @@ Sends a notification email to Platform admins reporting payment error.
 | member_info[language_iso] <br>`Optional` |  Member language iso used on failed transaction |
 | member_info[reference] <br>`Optional` | Member reference used on failed transaction  |
 
+## Response
 
 ## **Status Code**
 
 `201` if Successful 
+
+## **Content**
+
+| Field | Description |
+| ------------------ | ------------- |
+| **success** | True if operation went OK, false otherwise  |
 
 ## **Example Request**
 
