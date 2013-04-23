@@ -3,7 +3,7 @@ Returns movement and homepage info
 
 | Parameters         |               |
 | ------------------ | ------------- |
-| movement_id  <br>`Mandatory`  | |
+| movement_id  <br>`Mandatory`  | Required Movement Identifier |
 
 ## Response
 
