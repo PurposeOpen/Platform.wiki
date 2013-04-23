@@ -7,9 +7,18 @@ Returns the requested member's data
 | movement_id<br>`Mandatory`      | Movement ID |
 | email<br>`Mandatory`      | Email address of the user who's data we are requesting |
 
-## **Status Code**
+## Response
+
+### **Status Code**
 
 `200` if Successful
+
+### **Content**
+
+| Field | Description |
+|---------------|------------------------|
+| **success** | Boolean value indicating if member was found or not |
+| **_Member's fields_**<br>i.e.: first_name, last_name, email, etc. | See [Member](https://github.com/PurposeOpen/Platform/wiki/Response-fields#member) |
 
 ## **Example Request**
 Content-Type: application/x-www-form-urlencoded<br>
