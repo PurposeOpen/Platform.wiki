@@ -41,7 +41,7 @@ Take action on the requested action page's ask module which can be a Petition, D
 | Field | Description |
 | ------------------ | ------------- |
 | **success** | True is operation went OK, false otherwise |
-| **next_page_identifier** | Next Action Page identifier on workflow |
+| **next_page_identifier** | Slug of the page to redirect after take action on current work-flow |
 | **member_id** | Member identifier |
 
 ## **Example Request**
