@@ -114,7 +114,7 @@
 
 | Field | Description |
 |-------|-------------|
-| **action_sequence_id** |  |
+| **action_sequence_id** | Action page sequence identifier  |
 | **alternate_key** | Action page Alternate Identifier |
 | **content_page_collection_id** | Related Collection id |
 | **created_at** | Action page creation date |
