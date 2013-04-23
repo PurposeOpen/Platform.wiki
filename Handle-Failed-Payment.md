@@ -13,9 +13,17 @@ Processes the failed payment, sending an error notification email to Administrat
 | reference<br>`Optional`      | Donation External Reference Number |
 | donation_amount_in_cents<br>`Optional`      | User Donation amount |
 
+## Response
+
 ## **Status Code**
 
 `200` if Successful<br>
+
+## **Content**
+
+| Field | Description |
+| ------------------ | ------------- |
+| success | true if error processing went OK false otherwise. |
 
 ## **Example Request**
 Content-Type: application/x-www-form-urlencoded<br>
