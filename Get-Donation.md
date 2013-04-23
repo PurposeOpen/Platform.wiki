@@ -18,31 +18,31 @@ Returns a Donation with the requested subscription ID
 
 | Field | Description |
 | ------------------ | ------------- |
-| active ||
-| amount_in_cents ||
-| amount_in_dollar_cents ||
-| content_module_id ||
-| created_at ||
-| currency ||
-| dismissed_at ||
-| email_id ||
-| flagged_because ||
-| flagged_since ||
-| frequency ||
-| id ||
-| identifier ||
-| last_donated_at ||
-| last_tried_at ||
-| order_id ||
-| page_id ||
-| payment_method ||
-| receipt_frequency ||
-| recurring_trigger_id ||
-| subscription_amount ||
-| subscription_id ||
-| transaction_id ||
-| updated_at ||
-| user_id ||
+| active | Flag to indicate if donation is active or not |
+| amount_in_cents | Donation amount in cents|
+| amount_in_dollar_cents | Donation amount in dollar cents |
+| content_module_id | Content module identified related to current donation |
+| created_at | Donation creation date|
+| currency | Donation currency|
+| dismissed_at | Donation dismissed date|
+| email_id | Email identifier related to current donation |
+| flagged_because | Donation flagged cause |
+| flagged_since | Donation flagged date |
+| frequency | Donation frequency |
+| id | Donation identifier |
+| identifier | Donation external identifier |
+| last_donated_at | Donation last donated date|
+| last_tried_at | Donation last tried date|
+| order_id | Donation order identifier |
+| page_id | Page identifier related to current donation |
+| payment_method | Donation payment method |
+| receipt_frequency | Donation receipt frequency |
+| recurring_trigger_id | Donation recurring trigger identifier |
+| subscription_amount | Donation subscription amount |
+| subscription_id | Donation subscription identifier |
+| transaction_id | Donation transaction identifier |
+| updated_at | Donation updated date |
+| user_id | Donor user identifier |
 | user |  See [Member](https://github.com/PurposeOpen/Platform/wiki/Response-fields#member)  |
 | action_page |  See [Action Page](https://github.com/PurposeOpen/Platform/wiki/Response-fields#action-page) |
 
