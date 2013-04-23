@@ -127,7 +127,7 @@
 | **name** |  |
 | **paginate_main_content** |  |
 | **position** |  |
-| **required_user_details** |  |
+| **required_user_details** | See [Member Required Fields](https://github.com/PurposeOpen/Platform/wiki/Response-fields#member-required-fields)  |
 | **slug** |  |
 | **updated_at** |  |
 | **updated_by** |  |
