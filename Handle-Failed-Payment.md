@@ -4,14 +4,14 @@ Processes the failed payment, sending an error notification email to admins
 
 | Parameters         |               |
 | ------------------ | ------------- |
-| movement_id<br>`Mandatory`      |  |
-| action_page<br>`Mandatory`      |  |
-| subscription_id<br>`Mandatory`      |  |
-| error_code<br>`Optional`      |  |
-| message<br>`Optional`      |  |
-| member_email<br>`Optional`      |  |
+| movement_id<br>`Mandatory`      | Movement Identifier related to Donation Payment Error |
+| action_page<br>`Mandatory`      | Action Page related to Donation Payment Error  |
+| subscription_id<br>`Mandatory`      | Subscription Identifier (if payment is recurring)  related to Donation Payment Error|
+| error_code<br>`Optional`      | Payment Gateway Error Code related to Donation Payment Error |
+| message<br>`Optional`      | Payment Gateway Error Message related to Donation Payment Error  |
+| member_email<br>`Optional`      | User Email that did Donation|
 | reference<br>`Optional`      |  |
-| donation_amount_in_cents<br>`Optional`      |  |
+| donation_amount_in_cents<br>`Optional`      | User Donation amount |
 
 ## **Status Code**
 
