@@ -66,7 +66,7 @@ Content-Type: application/json<br>
 "live_content_module_id":328690,
 "options":{},
 "public_activity_stream_template":null,
-"title":null,|
+"title":null,
 "updated_at":"2013-03-25T19:08:51Z",
 "type":"HtmlModule"}]
 }
