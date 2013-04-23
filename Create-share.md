@@ -9,6 +9,8 @@ Creates a new share for the requested action page, user and type of share
 | user_id<br>`Mandatory`      | User ID for which we want to create the share              |
 | share_type<br>`Mandatory`      | One of the following: 'facebook', 'twitter' or 'email'              |
 
+## Response
+
 ## **Status Code**
 
 `200` if Successful<br>
