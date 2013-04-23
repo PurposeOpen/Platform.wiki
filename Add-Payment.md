@@ -21,8 +21,8 @@ Adds a new payment for a recurring donation
 
 | Field | Description |
 | ------------------ | ------------- |
-| success | true if processing went OK false otherwise. |
-| text | Error description if donation can not be found. |
+| **success** | true if processing went OK false otherwise. |
+| **text** | Error description if donation can not be found. |
 
 
 ## **Example Request**
