@@ -7,14 +7,14 @@ Gets the Content Page with the requested ID
 | movement_id  <br>`Mandatory`      | Movement Id for which we want to request the Content Page |
 | id  <br>`Mandatory`      | Requested Content Page Id              |
 
-### Response
+## Response
 
-## **Status Code**
+### **Status Code**
 
 `200` if Successful <br>
 `404` Not Found
 
-## **Content**
+### **Content**
 
 | Field              | Description   |
 | ------------------ | ------------- |
