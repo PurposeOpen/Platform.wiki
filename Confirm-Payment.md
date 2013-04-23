@@ -7,14 +7,14 @@ Marks a donation as confirmed (active)
 | movement_id<br>`Mandatory`      | Movement Identifier Related to current Donation |
 | transaction_id<br>`Mandatory`      | Payment Gateway Transaction Identifier Associated to current payment |
 
-### Response
+## Response
 
-## **Status Code**
+### **Status Code**
 
 `200` if Successful<br>
 `404` if Donation Not Found
 
-## **Content**
+### **Content**
 
 | Field | Description |
 | ------------------ | ------------- |
