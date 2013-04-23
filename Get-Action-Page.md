@@ -33,7 +33,6 @@ Gets the Action Page with the requested ID
 | **_SideBar Content Modules Field's_**<br>i.e.: alternate_key, content, created_at, etc.  |  See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)               |
 | **_Footer Content Modules Field's_**<br>i.e.: alternate_key, content, created_at, etc.  |  See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)               |
 
-
 ## **Example Request**
 
 Accept-Language: "en"
