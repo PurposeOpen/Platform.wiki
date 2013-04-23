@@ -25,10 +25,9 @@ Gets the Action Page with the requested ID
 | **member_count** | Action page member count |
 | **facebook_title** | Action page title to display on Facebook|
 | **facebook_description** | Action page description to display on Facebook |
-| **facebook_image_url** | |
+| **facebook_image_url** | Action page image url to display on Facebook |
 | **actions_taken_count** | Users action taken count|
 | **shares** | User shares count |
-| **facebook_image_url** | Action page image url to display on Facebook |
 | **_Headers Content Modules Field's_**<br>i.e.: alternate_key, content, created_at, etc.  |  See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)               |
 | **_Main Content Modules Field's_**<br>i.e.: alternate_key, content, created_at, etc.  |  See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)               |
 | **_SideBar Content Modules Field's_**<br>i.e.: alternate_key, content, created_at, etc.  |  See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)               |
