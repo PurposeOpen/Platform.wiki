@@ -8,10 +8,19 @@ Retrieves the activity feed for the requested Content Module ID if provided, oth
 | module_id<br>`Optional`      | Module Id for which we want to retrieve the Activity Feed              |
 | type<br>`Optional`      | Activity Type, must be either 'comments' or empty / not sent. If ''comments'', retrieves only user activities which contain a comment |
 
+## Response
 
 ## **Status Code**
 
 `200` if Successful 
+
+## **Content**
+
+| Field | Description |
+| ------------------ | ------------- |
+| **_Feeds's fields_**<br>i.e.: id, html, timestamp , etc. | See [Feed](https://github.com/PurposeOpen/Platform/wiki/Response-fields#feed) |
+
+
 
 ## **Example Request**
 
