@@ -8,7 +8,7 @@ Retrieves the shares count for the requested action page
 | page_id<br>`Mandatory`      | Action Page ID for which we want to retrieve the share counts              |
 | id<br>`Optional`      | Action Page ID for which we want to retrieve the share counts              |
 
-## Response
+### Response
 
 ## **Status Code**
 
