@@ -13,6 +13,14 @@ Retrieves the shares count for the requested action page
 `200` if Successful<br>
 `400` If Action Page ID not provided
 
+## **Content**
+
+| Field              | Description   |
+| ------------------ | ------------- |
+| facebook           | Facebook shares count             |
+| twitter            | Twitter shares count              |
+| email              | Email to a Friend shares count    |
+
 ## **Example Request**
 
 Content-Type: application/x-www-form-urlencoded<br>
