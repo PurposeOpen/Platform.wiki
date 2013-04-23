@@ -115,22 +115,22 @@
 | Field | Description |
 |-------|-------------|
 | **action_sequence_id** |  |
-| **alternate_key** | Action Page Alternate Identifier |
-| **content_page_collection_id** |  |
-| **created_at** | Action Page creation date |
-| **created_by** | Action Page User Name created by |
-| **crowdring_campaign_name** |  |
-| **deleted_at** | Action Page deletion date |
+| **alternate_key** | Action page Alternate Identifier |
+| **content_page_collection_id** | Related Collection id |
+| **created_at** | Action page creation date |
+| **created_by** | Action page User Name created by |
+| **crowdring_campaign_name** |  Campaign Name related to current action page|
+| **deleted_at** | Action page deletion date |
 | **id** | Action page identifier |
 | **live_page_id** | Action page live identifier |
 | **movement_id** | Movement identifier related to current action page |
-| **name** |  Action Page Name|
-| **paginate_main_content** |  |
-| **position** |  |
+| **name** |  Action page Name|
+| **paginate_main_content** | Flag to indicate if main action page content should be paginated or not |
+| **position** | Action page position |
 | **required_user_details** | See [Member Required Fields](https://github.com/PurposeOpen/Platform/wiki/Response-fields#member-required-fields)  |
 | **slug** | Action Page slug |
 | **updated_at** | Action page updated date |
 | **updated_by** | User Name created by |
-| **views** | Number of time viewed by users |
+| **views** | Number of times viewed by users |
 
 
