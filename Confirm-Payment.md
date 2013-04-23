@@ -18,8 +18,8 @@ Marks a donation as confirmed (active)
 
 | Field | Description |
 | ------------------ | ------------- |
-| success | true if processing went OK false otherwise. |
-| text | error description if donation can not be found. |
+| **success** | true if processing went OK false otherwise. |
+| **text** | error description if donation can not be found. |
 
 
 ## **Example Request**
