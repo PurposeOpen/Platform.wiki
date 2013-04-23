@@ -21,7 +21,6 @@ Gets the Content Page with the requested ID
 | Id                 | Content Page Identifier              |
 | Name               | Content Page Name              |
 | Type               | Content Page Type              |
-| Featured Contents  | Content Page Featured Content              |
 | **_Headers Content Modules Field's_**  |  See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)               |
 | **_Main Content Modules Field's_**  | See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)               |
 | **_SideBar Content Modules Field's_**  | See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)              |
@@ -34,8 +33,7 @@ Accept-Language: "en"
 200 (OK)<br>
 Content-Type: application/json<br>
 ```json
-{"featured_contents":{},
-"id":35729,
+{"id":35729,
 "name":"API testing",
 "type":"ContentPage",
 "header_content_modules":[{"alternate_key":null,
