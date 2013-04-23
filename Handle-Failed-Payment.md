@@ -13,13 +13,13 @@ Processes the failed payment, sending an error notification email to Administrat
 | reference<br>`Optional`      | Donation External Reference Number |
 | donation_amount_in_cents<br>`Optional`      | User Donation amount |
 
-### Response
+## Response
 
-## **Status Code**
+### **Status Code**
 
 `200` if Successful<br>
 
-## **Content**
+### **Content**
 
 | Field | Description |
 | ------------------ | ------------- |
