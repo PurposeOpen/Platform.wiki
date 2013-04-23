@@ -1,6 +1,6 @@
 **POST /api/movements/:movement_id/donations/handle_failed_payment(.:format)**
 
-Processes the failed payment, sending an error notification email to admins
+Processes the failed payment, sending an error notification email to Administrator and Donor User Email
 
 | Parameters         |               |
 | ------------------ | ------------- |
@@ -9,8 +9,8 @@ Processes the failed payment, sending an error notification email to admins
 | subscription_id<br>`Mandatory`      | Subscription Identifier (if payment is recurring)  related to Donation Payment Error|
 | error_code<br>`Optional`      | Payment Gateway Error Code related to Donation Payment Error |
 | message<br>`Optional`      | Payment Gateway Error Message related to Donation Payment Error  |
-| member_email<br>`Optional`      | User Email that did Donation|
-| reference<br>`Optional`      |  |
+| member_email<br>`Optional`      | Donor User Email |
+| reference<br>`Optional`      | Donation External Reference Number |
 | donation_amount_in_cents<br>`Optional`      | User Donation amount |
 
 ## **Status Code**
