@@ -21,9 +21,9 @@ Gets the Content Page with the requested ID
 | Id                 | Content Page Identifier              |
 | Name               | Content Page Name              |
 | Type               | Content Page Type, possibles values are (ActionPage,ContentPage)              |
-| **_Headers Content Modules Field's_**  |  See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)               |
-| **_Main Content Modules Field's_**  | See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)               |
-| **_SideBar Content Modules Field's_**  | See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)              |
+| **_Headers Content Modules Field's_**<br>i.e.: alternate_key, content, created_at, etc.  |  See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)               |
+| **_Main Content Modules Field's_**<br>i.e.: alternate_key, content, created_at, etc.  | See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)               |
+| **_SideBar Content Modules Field's_**<br>i.e.:  alternate_key, content, created_at, etc.  | See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)              |
 
 ## **Example Request**
 
