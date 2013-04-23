@@ -6,10 +6,24 @@ Gets the preview of the Content Page with the requested ID
 | ------------------ | ------------- |
 | movement_id  <br>`Mandatory`      | Movement Id for which we want to request the Content Page Preview               |
 | id  <br>`Mandatory`      | Requested Content Page Id Preview |
+
+## Response
+
 ## **Status Code**
 
 `200` if Successful <br>
 `404` Not Found
+
+## **Content**
+
+| Field              | Description   |
+| ------------------ | ------------- |
+| Id                 | Content Page Identifier              |
+| Name               | Content Page Name              |
+| Type               | Content Page Type, possibles values are (ActionPage,ContentPage)              |
+| **_Headers Content Modules Field's_**<br>i.e.: alternate_key, content, created_at, etc.  |  See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)               |
+| **_Main Content Modules Field's_**<br>i.e.: alternate_key, content, created_at, etc.  | See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)               |
+| **_SideBar Content Modules Field's_**<br>i.e.:  alternate_key, content, created_at, etc.  | See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)              |
 
 ## **Example Request**
 
@@ -19,8 +33,7 @@ Accept-Language: "en"
 200 (OK)<br>
 Content-Type: application/json<br>
 ```json
-{"featured_contents":{},
-"id":35729,
+{"id":35729,
 "name":"API testing",
 "type":"ContentPage",
 "header_content_modules":[{"alternate_key":null,
