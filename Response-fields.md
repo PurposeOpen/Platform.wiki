@@ -95,6 +95,6 @@
 | **public_activity_stream_template** |  |
 | **title** |  |
 | **updated_at** |  |
-| **type** |  |
+| **type** | Content Module Type, possible values are ('HtmlModule','PetitionModule','TellAFriendModule','JoinModule','AccordionModule','UnsubscribeModule','DonationModule','EmailTargetsModule','TaxDeductibleDonationModule','NonTaxDeductibleDonationModule')  |
 
 
