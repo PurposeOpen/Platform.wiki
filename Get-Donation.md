@@ -43,8 +43,8 @@ Returns a Donation with the requested subscription ID
 | **transaction_id** | Donation transaction identifier |
 | **updated_at** | Donation updated date |
 | **user_id** | Donor user identifier |
-| **user** |  See [Member](https://github.com/PurposeOpen/Platform/wiki/Response-fields#member)  |
-| **action_page** |  See [Action Page](https://github.com/PurposeOpen/Platform/wiki/Response-fields#action-page) |
+| **_user_** |  See [Member](https://github.com/PurposeOpen/Platform/wiki/Response-fields#member)  |
+| **_action_page_** |  See [Action Page](https://github.com/PurposeOpen/Platform/wiki/Response-fields#action-page) |
 
 ## **Example Request**
 Content-Type: application/x-www-form-urlencoded<br>
