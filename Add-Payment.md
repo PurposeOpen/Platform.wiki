@@ -4,11 +4,11 @@ Adds a new payment for a recurring donation
 
 | Parameters         |               |
 | ------------------ | ------------- |
-| movement_id<br>`Mandatory`      |  |
-| transaction_id<br>`Mandatory`      |  |
-| subscription_id<br>`Mandatory`      |  |
-| amount_in_cents<br>`Mandatory`      |  |
-| order_number<br>`Mandatory`      |  |
+| movement_id<br>`Mandatory`      |  Movement Identifier Related to current Donation|
+| transaction_id<br>`Mandatory`      | New Payment Gateway Transaction Identifier Associated to current payment |
+| subscription_id<br>`Mandatory`      | Donation Subscription Identifier  |
+| amount_in_cents<br>`Mandatory`      | Donation Amount |
+| order_number<br>`Mandatory`      | Invoice Number |
 
 ## Response
 
