@@ -10,14 +10,14 @@ Adds a new payment for a recurring donation
 | amount_in_cents<br>`Mandatory`      | Donation Amount |
 | order_number<br>`Mandatory`      | Invoice Number |
 
-### Response
+## Response
 
-## **Status Code**
+### **Status Code**
 
 `200` if Successful<br>
 `404` if Donation Not Found
 
-## **Content**
+### **Content**
 
 | Field | Description |
 | ------------------ | ------------- |
