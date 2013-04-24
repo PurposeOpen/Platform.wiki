@@ -23,6 +23,9 @@
 | [GET /api/movements/:movement_id/action_pages/:id/preview(.:format)](https://github.com/PurposeOpen/Platform/wiki/Action-Page-Preview) | Gets the preview of the Action Page with the requested ID
   |
 | [GET /api/movements/:movement_id/action_pages/:id(.:format)](https://github.com/PurposeOpen/Platform/wiki/Get-Action-Page) | Gets the Action Page with the requested ID |
+  | 
+| [GET /api/movements/:movement_id/action_pages/:id/share_counts(.:format)](https://github.com/PurposeOpen/Platform/wiki/Get-Share-Counts)      | Retrieves the shares count for the requested action page
+  |
 
 ### Donations
 
@@ -56,6 +59,4 @@
 
 | Resource                                                | Description                                   |
 | ------------------------------------------------------- | --------------------------------------------- |
-| [GET /api/movements/:movement_id/shares/:id/share_counts(.:format)](https://github.com/PurposeOpen/Platform/wiki/Get-Share-Counts)      | Retrieves the shares count for the requested action page
-  |
 | [POST /api/movements/:movement_id/shares(.:format)](https://github.com/PurposeOpen/Platform/wiki/Create-Share)      | Creates a new share for the requested action page, user and type of share  |
