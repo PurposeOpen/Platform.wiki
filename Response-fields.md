@@ -133,4 +133,10 @@
 | **updated_by** | User Name created by |
 | **views** | Number of times viewed by users |
 
+### Share Counts ###
 
+| Field | Description |
+|-------|-------------|
+| **facebook**           | Facebook shares count             |
+| **twitter**            | Twitter shares count              |
+| **email**              | Email to a Friend shares count    |
