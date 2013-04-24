@@ -27,7 +27,7 @@
 | [GET /api/movements/:movement_id/action_pages/:id/share_counts(.:format)](https://github.com/PurposeOpen/Platform/wiki/Get-Share-Counts)      | Retrieves the shares count for the requested action page
   |
 
-### Donations
+## Donations
 
 | Resource                                                | Description                                   | 
 | ------------------------------------------------------- | --------------------------------------------- | 
