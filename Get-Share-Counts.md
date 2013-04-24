@@ -19,9 +19,7 @@ Retrieves the shares count for the requested action page
 
 | Field              | Description   |
 | ------------------ | ------------- |
-| **facebook**           | Facebook shares count             |
-| **twitter**            | Twitter shares count              |
-| **email**              | Email to a Friend shares count    |
+| **_Share counts_** | See [Share Counts](https://github.com/PurposeOpen/Platform/wiki/Response-fields#share-counts) |
 
 ## **Example Request**
 
