@@ -1,12 +1,12 @@
-**GET /api/movements/:movement_id/shares/:id/share_counts(.:format)**
+**GET /api/movements/:movement_id/action_pages/:id/share_counts(.:format)**
+
 
 Retrieves the shares count for the requested action page
 
 | Parameters         |               |
 | ------------------ | ------------- |
-| movement_id<br>`Mandatory`      | Movement ID for which we want to retrieve the share counts|
-| page_id<br>`Mandatory`      | Action Page ID for which we want to retrieve the share counts              |
-| id<br>`Optional`      | Action Page ID for which we want to retrieve the share counts              |
+| movement_id<br>`Mandatory` | Movement ID for which we want to retrieve the share counts |
+| id<br>`Mandatory` | Action Page ID for which we want to retrieve the share counts |
 
 ## Response
 
@@ -23,11 +23,7 @@ Retrieves the shares count for the requested action page
 
 ## **Example Request**
 
-Content-Type: application/x-www-form-urlencoded<br>
-Accept-Language: "en"<br>
-```
-page_id=1234
-```
+Accept-Language: "en"
 
 ## **Example Response**
 200 (OK)<br>
