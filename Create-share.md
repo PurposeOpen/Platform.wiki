@@ -13,7 +13,7 @@ Creates a new share for the requested action page, user and type of share
 
 ### **Status Code**
 
-`200` if Successful<br>
+`201` if Successful<br>
 `400` If share data is invalid"
 
 ### **Content**
