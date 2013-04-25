@@ -29,6 +29,6 @@ Creating a Heroku app from the repo's directory [creates a remote](https://devce
 `git push heroku master`
 
 ### What Will it Cost?
-How much it costs to run your site depends on the traffic your movement receives, and the size of the movement (how much data it generates, emailing volume).
+How much it costs to run your site depends on the traffic your movement receives, and how much data it generates (number of members, emailing volume).
 
 You can estimate your costs with Heroku's [cost calculator](https://www.heroku.com/pricing) and [Addons page](https://addons.heroku.com/).
