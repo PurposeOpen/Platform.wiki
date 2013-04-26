@@ -1,4 +1,4 @@
-**GET /api/movements/:movement_id/donations/:id(.:format)**
+**GET /api/movements/:movement_id/donations(.:format)**
 
 Returns a Donation with the requested subscription ID
 
