@@ -1,4 +1,4 @@
-**GET /api/movements/:movement_id/member(.:format)**
+**GET /api/movements/:movement_id/members(.:format)**
 
 Returns the requested member's data 
 
