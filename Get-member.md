@@ -18,7 +18,16 @@ Returns the requested member's data
 | Field | Description |
 |---------------|------------------------|
 | **success** | Boolean value indicating if member was found or not |
-| **_Member's fields_**<br>i.e.: first_name, last_name, email, etc. | See [Member](https://github.com/PurposeOpen/Platform/wiki/Response-fields#member) |
+| **id** | Member's internal ID |
+| **first_name** | Member's first name |
+| **last_name** | Member's last name |
+| **email** | Member's email address |
+| **country_iso** | Member's country ISO code |
+| **postcode** | Member's ZIP/Postcode |
+| **home_number** | Member's home phone number |
+| **mobile_number** | Member's mobile phone number |
+| **street_address** | Member's street address |
+| **suburb** | Member's suburb |
 
 ## **Example Request**
 Content-Type: application/x-www-form-urlencoded<br>
@@ -31,31 +40,15 @@ Content-Type: application/json
 
 ```json
 {"country_iso": "us",
-"created_at": "2013-01-01T00:00:00Z",
-"created_by": "Admin",
-"deleted_at": null,
 "email": "john.doe@example.com",
 "first_name": "John",
 "home_number": "555-5555",
 "id": 12345,
-"is_admin": false,
-"is_member": true,
-"is_volunteer": false,
-"join_email_sent": null,
-"language_id": 1,
 "last_name": "Doe",
 "mobile_number": "555-4444",
-"movement_id": 1,
-"name_safe": true,
-"permanently_unsubscribed": null,
 "postcode": "10011",
-"random": 0.677343,
-"source": "movement",
-"state": "NY",
 "street_address": "5th Avenue",
 "suburb": "New York",
-"updated_at": "2013-01-01T00:00:00Z",
-"updated_by": "Admin",
 "success": true
 }
 ```
