@@ -1,19 +1,12 @@
 **POST /api/movements/:movement_id/members(.:format)**
 
-Creates a new Member on Platform for given movement id
+Creates a new Member on Platform for given movement id.<br> 
+**Note:** This is intended to be used from the Join page, where **only** the member's email is supplied, therefore any other member fields sent on the request will be ignored and won't be assigned to the new member.
 
 | Parameters         |               |
 | ------------------ | ------------- |
 | movement_id  <br>`Mandatory`      | Movement Id for which we want to create a new Member               |
 | member[email] <br>`Mandatory`      | New Member Email Adress              |
-| member[first_name] <br>`Optional` | New Member First Name              |
-| member[last_name] <br>`Optional` | New Member Last Name               |
-| member[mobile_number] <br>`Optional` | New Member Mobile Number              |
-| member[home_number] <br>`Optional` | New Member Home Number              |
-| member[street_address] <br>`Optional` | New Member Address              |
-| member[suburb] <br>`Optional` | New Member Suburb Address              |
-| member[country_iso] <br>`Optional` | New Member Country ISO Code              |
-| member[postcode] <br>`Optional` | New Member Postal Code Address              |
 
 ## Response
 
