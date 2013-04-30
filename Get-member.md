@@ -18,16 +18,7 @@ Returns the requested member's data
 | Field | Description |
 |---------------|------------------------|
 | **success** | Boolean value indicating if member was found or not |
-| **id** | Member's internal ID |
-| **first_name** | Member's first name |
-| **last_name** | Member's last name |
-| **email** | Member's email address |
-| **country_iso** | Member's country ISO code |
-| **postcode** | Member's ZIP/Postcode |
-| **home_number** | Member's home phone number |
-| **mobile_number** | Member's mobile phone number |
-| **street_address** | Member's street address |
-| **suburb** | Member's suburb |
+| **_Member's fields_**<br>i.e.: first_name, last_name, email, etc. | See [Member](https://github.com/PurposeOpen/Platform/wiki/Response-fields#member) |
 
 ## **Example Request**
 Content-Type: application/x-www-form-urlencoded<br>
