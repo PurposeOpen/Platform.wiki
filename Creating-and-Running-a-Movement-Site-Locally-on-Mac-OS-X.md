@@ -14,6 +14,8 @@ Set up the [environment variables](https://github.com/PurposeOpen/Platform/wiki/
 
 [Seed sample content into the Purpose Platform](https://github.com/PurposeOpen/Platform/wiki/Running-the-Purpose-Platform-Locally-on-Mac-OS-X#seed-data). This should create a platform administrator user account with the username 'admin@admin.com' and password 'password'. Log in with this account and create a movement with your movement's name.
 
+ - Create at least one social account for the homepage: https://localhost:5000/admin/movements/your_movement/homepages/edit
+
 ### Up and Running
 - Start a local server running the Purpose Platform.
 - Load the environment variables
