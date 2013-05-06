@@ -21,7 +21,6 @@ Adds a new payment for a recurring donation
 
 | Field | Description |
 | ------------------ | ------------- |
-| **success** | true if processing went OK false otherwise. |
 | **text** | Error description if donation can not be found. |
 
 
@@ -34,10 +33,5 @@ subscription_id=6a3559a376a641949c7dd32baa289645&amount_in_cents=1000&transactio
 
 ## **Example Response**
 200 (OK)<br>
-Content-Type: application/json
-
-```json
-{"success": true}
-```
 
 [back](https://github.com/PurposeOpen/Platform/wiki/API-Docs)
