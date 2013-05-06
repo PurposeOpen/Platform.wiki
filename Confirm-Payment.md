@@ -18,7 +18,6 @@ Marks a donation as confirmed (active)
 
 | Field | Description |
 | ------------------ | ------------- |
-| **success** | true if processing went OK false otherwise. |
 | **text** | error description if donation can not be found. |
 
 
@@ -31,10 +30,5 @@ transaction_id=1aa1b2c3dd01234a7111122dddaa0fff
 
 ## **Example Response**
 200 (OK)<br>
-Content-Type: application/json
-
-```json
-{"success": true}
-```
 
 [back](https://github.com/PurposeOpen/Platform/wiki/API-Docs)
