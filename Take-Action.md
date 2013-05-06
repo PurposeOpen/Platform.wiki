@@ -33,14 +33,14 @@ Take action on the requested action page's ask module which can be a Petition, D
 
 ### **Status Code**
 
-`201` if Successful <br>
-`500` If an error occur
+`201` if successful<br>
+`400` if member already took the action<br>
+`500` if any other error occur
 
 ### **Content**
 
 | Field | Description |
 | ------------------ | ------------- |
-| **success** | True is operation went OK, false otherwise |
 | **next_page_identifier** | Slug of the page to redirect after take action on current work-flow |
 | **member_id** | Member identifier |
 
@@ -64,8 +64,7 @@ member_info[email]=newmember@example.com&member_info[first_name]=John&member_inf
 201 (OK)<br>
 Content-Type: application/json<br>
 ```json
-{"success":true,
-"next_page_identifier":1234,
+{"next_page_identifier":1234,
 "member_id":1000
 }
 ```
