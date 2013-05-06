@@ -11,13 +11,14 @@ Returns the requested member's data
 
 ### **Status Code**
 
-`200` if Successful
+`200` if successful<br>
+`400` if email request parameter is not included or is empty<br>
+`404` if member is not found
 
 ### **Content**
 
 | Field | Description |
 |---------------|------------------------|
-| **success** | Boolean value indicating if member was found or not |
 | **_Member's fields_**<br>i.e.: first_name, last_name, email, etc. | See [Member](https://github.com/PurposeOpen/Platform/wiki/Response-fields#member) |
 
 ## **Example Request**
@@ -39,8 +40,7 @@ Content-Type: application/json
 "mobile_number": "555-4444",
 "postcode": "10011",
 "street_address": "5th Avenue",
-"suburb": "New York",
-"success": true
+"suburb": "New York"
 }
 ```
 
