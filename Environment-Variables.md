@@ -22,20 +22,21 @@ The environment variables below are required in order to run the movement on Pur
 **SENDGRID_USERNAME**
 - Credentials for sendgrid account used for sending platform admin administration emails (admin creation/password change).
 
-**MOVEMENT-SLUG_BLAST_EMAIL_DOMAIN**  
-**MOVEMENT-SLUG_BLAST_EMAIL_PASSWORD**  
-**MOVEMENT-SLUG_BLAST_EMAIL_USERNAME**
+**[MOVEMENT-SLUG]_BLAST_EMAIL_DOMAIN**  
+**[MOVEMENT-SLUG]_BLAST_EMAIL_PASSWORD**  
+**[MOVEMENT-SLUG]_BLAST_EMAIL_USERNAME**
 * Sendgrid credentials for account used for blasting. 
-* **MOVEMENT-SLUG** is the name of the movement in uppercase with all spaces removed. 
-  * For example 'Test Movement' becomes 'TESTMOVEMENT'.
+  * For example 'Test Movement' ([the MOVEMENT_NAME environment var set in the movement app](https://github.com/PurposeOpen/Platform/wiki/_preview#movement-app)) becomes 'TESTMOVEMENT'.
+  * therefore the full variable would be: TESTMOVEMENT_BLAST_EMAIL_DOMAIN  
 
-**MOVEMENT-SLUG_TARGET_EMAIL_DOMAIN**  
-**MOVEMENT-SLUG_TARGET_EMAIL_PASSWORD**  
-**MOVEMENT-SLUG_TARGET_EMAIL_USERNAME**
+**[MOVEMENT-SLUG]_TARGET_EMAIL_DOMAIN**  
+**[MOVEMENT-SLUG]_TARGET_EMAIL_PASSWORD**  
+**[MOVEMENT-SLUG]_TARGET_EMAIL_USERNAME**
 * Sendgrid credentials for account used for 'target decision-maker' petition emails. 
-* **MOVEMENT-SLUG** is the name of the movement in uppercase with all spaces removed. 
-  * For example 'Test Movement' becomes 'TESTMOVEMENT'.
-
+* **[MOVEMENT-SLUG]** is the name of the movement in uppercase with all spaces removed. 
+  * For example 'Test Movement' ([the MOVEMENT_NAME environment var set in the movement app](https://github.com/PurposeOpen/Platform/wiki/_preview#movement-app)) becomes 'TESTMOVEMENT'.
+  * therefore the full variable would be: TESTMOVEMENT_TARGET_EMAIL_DOMAIN
+  
 **JOIN_EMAIL_TO**=no-reply@yourdomain.com
 - email address to send the api request to sendgrid with. It does not matter what you put here, it is only used to make the request to sendgrid. The recipient of the email is the user's email address.
 
