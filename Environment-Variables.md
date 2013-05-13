@@ -11,8 +11,8 @@ The environment variables below are required in order to run the movement on Pur
 **PLATFORM_BASE_URI**=http://localhost:5000/api
 - api endpoint
 
-**MOVEMENT_ID**=movement-slug  
-**MOVEMENT_NAME**=Movement Slug
+**MOVEMENT_ID**=movement-name  
+**MOVEMENT_NAME**=Movement Name
 
 ## Sending Emails
 
