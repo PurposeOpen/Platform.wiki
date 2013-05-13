@@ -26,6 +26,7 @@ The environment variables below are required in order to run the movement on Pur
 **[MOVEMENT-SLUG]_BLAST_EMAIL_PASSWORD**  
 **[MOVEMENT-SLUG]_BLAST_EMAIL_USERNAME**
 * Sendgrid credentials for account used for blasting. 
+* **[MOVEMENT-SLUG]** is the name of the movement in uppercase with all spaces removed. 
   * For example 'Test Movement' ([the MOVEMENT_NAME environment var set in the movement app](https://github.com/PurposeOpen/Platform/wiki/_preview#movement-app)) becomes 'TESTMOVEMENT'.
   * therefore the full variable would be: TESTMOVEMENT_BLAST_EMAIL_DOMAIN  
 
