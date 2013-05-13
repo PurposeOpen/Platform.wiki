@@ -1,5 +1,5 @@
 ## Minimum Requirements
-The environment variables below are required in order to run the movement on Purpose Platform locally. A common practice is to put them in a .env file with 'export' commands, such as `export MOVEMENT_ID=movement_slug`. Source the .env file before starting the server, or just start the server with foreman which loads .env by default.
+The environment variables below are required in order to run the movement on Purpose Platform locally. A common practice is to put them in a .env file with 'export' commands, such as `export MOVEMENT_ID=movement-name`. Source the .env file before starting the server, or just start the server with foreman which loads .env by default.
 
 ### Purpose Platform
 
