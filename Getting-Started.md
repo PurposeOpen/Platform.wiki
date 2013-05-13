@@ -8,4 +8,6 @@
 
 ### [Environment Variables](https://github.com/PurposeOpen/Platform/wiki/Environment-Variables)
 
+### [Secure API](https://github.com/PurposeOpen/Platform/wiki/Secure-API)
+
 ### [Versioning](https://github.com/PurposeOpen/Platform/wiki/Versioning)
