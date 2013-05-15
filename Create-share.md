@@ -14,7 +14,7 @@ Creates a new share for the requested action page, user and type of share
 ### **Status Code**
 
 `201` if Successful<br>
-`400` If share data is invalid"
+`400` If share data is invalid
 
 ### **Content**
 N/A
