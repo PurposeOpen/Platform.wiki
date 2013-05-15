@@ -21,7 +21,7 @@ Gets the Action Page with the requested ID
 | **id** | Action page identifier |
 | **name** | Action page name |
 | **type** | Action page type |
-| **is_join_page** | Flag that mark an action page as a join oage |
+| **is_join_page** | Flag that mark an action page as a join page |
 | **member_count** | Action page member count |
 | **facebook_title** | Action page title to display on Facebook|
 | **facebook_description** | Action page description to display on Facebook |
