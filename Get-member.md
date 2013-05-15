@@ -4,16 +4,16 @@ Returns the requested member's data
 
 | Parameters         |               |
 | ------------------ | ------------- |
-| movement_id<br>`Mandatory`      | Movement ID |
+| movement_id<br>`Mandatory`      | Required Movement Identifier |
 | email<br>`Mandatory`      | Email address of the user who's data we are requesting |
 
 ## Response
 
 ### **Status Code**
 
-`200` if successful<br>
+`200` if Successful<br>
 `400` if email request parameter is not included or is empty<br>
-`404` if member is not found
+`404` if member is Not Found
 
 ### **Content**
 
@@ -25,8 +25,8 @@ Returns the requested member's data
 Accept-Language: "en"
 
 ## **Example Response**
-200 (OK)
-Content-Type: application/json
+200 (OK) <br>
+Content-Type: application/json <br>
 
 ```json
 {"country_iso": "us",
