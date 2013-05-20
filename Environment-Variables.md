@@ -47,6 +47,9 @@ The environment variables below are required in order to run the movement on Pur
 **WHITELISTED_EMAIL_TEST_DOMAINS**=(example.com,sample.com)
 - Email domains that can be blasted in a non-production environment. Used to ensure that only members of the dev team are included in blasts in the staging environment.
 
+**DISABLE_SENDGRID_INTERACTION**=(true/false)
+- When true, doesn't send request to Sendgrid to send emails (useful to debugging blasts).
+
 ## Optional Environment Variables for Running Locally and on a Remote Server
 
 ### Purpose Platform
