@@ -1,13 +1,14 @@
-**GET /api/movements/:movement_id/action_pages/:id/member_fields(.:format)**
+**GET /api/:locale/movements/:movement_id/action_pages/:id/member_fields(.:format)**
 
 Retrieves the required or missing member's fields for the requested member (identified by her email)
 
 | Parameters         |               |
 | ------------------ | ------------- |
 | movement_id<br>`Mandatory` | Movement Id for which we want to retrieve member fields |
-| id<br>`Mandatory` | Requested Content Page Id |
+| locale<br>`Mandatory` | Requested Action Page localized version |
+| id<br>`Mandatory` | Requested Action Page Id |
 | email<br>`Mandatory` | Requested user ember email |
-| callback<br>`Mandatory` | Javascript Function to callback after request completion|
+| callback<br>`Mandatory` | Javascript function to callback after request completion |
 
 ## Response
 
@@ -34,9 +35,8 @@ These fields can have any of the following values or not be present at all (if `
 
 
 ## **Example Request**
-
+GET /api/en/movements/test-movement/action_pages/1234/member_fields.json<br>
 Content-Type: application/x-www-form-urlencoded<br>
-Accept-Language: "en"<br>
 ```
 callback=jQuery17102797016181781271_1364302780656&email=john.doe%40example.com
 ```
