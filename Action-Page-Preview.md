@@ -1,9 +1,11 @@
-**GET /api/movements/:movement_id/action_pages/:id/preview(.:format)**
+**GET /api/:locale/movements/:movement_id/action_pages/:id/preview(.:format)**
+
 Gets the preview of the Action Page with the requested ID 
 
 | Parameters         |               |
 | ------------------ | ------------- |
 | movement_id  <br>`Mandatory` | Movement Id for which we want to request the Action Page Preview               |
+| locale<br>`Mandatory` | Requested Action Page localized version |
 | id  <br>`Mandatory`      | Requested Action Page Id Preview|
 
 
@@ -35,8 +37,7 @@ Gets the preview of the Action Page with the requested ID
 
 
 ## **Example Request**
-
-Accept-Language: "en"
+GET /api/en/movements/test-movement/action_pages/909/preview.json<br>
 
 ## **Example Response**
 200 (OK)<br>
