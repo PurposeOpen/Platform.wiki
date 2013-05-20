@@ -22,8 +22,8 @@ Marks a donation as confirmed (active)
 
 
 ## **Example Request**
+POST /api/movements/test-movement/donations/confirm_payment.json<br>
 Content-Type: application/x-www-form-urlencoded<br>
-Accept-Language: "en"<br>
 ```
 transaction_id=1aa1b2c3dd01234a7111122dddaa0fff
 ```
