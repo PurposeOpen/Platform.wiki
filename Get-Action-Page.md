@@ -1,9 +1,11 @@
-**GET /api/movements/:movement_id/action_pages/:id(.:format)**
+**GET /api/:locale/movements/:movement_id/action_pages/:id(.:format)**
+
 Gets the Action Page with the requested ID
 
 | Parameters         |               |
 | ------------------ | ------------- |
 | movement_id  <br>`Mandatory`  | Movement Id for which we want to request the Action Page |
+| locale<br>`Mandatory` | Requested Action Page localized version |
 | id  <br>`Mandatory`      | Requested Action Page Id |
 
 ## Response
@@ -34,8 +36,7 @@ Gets the Action Page with the requested ID
 | **_Footer Content Modules Field's_**<br>i.e.: alternate_key, content, created_at, etc.  |  See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)               |
 
 ## **Example Request**
-
-Accept-Language: "en"
+GET /api/en/movements/test-movement/action_pages/909.json
 
 ## **Example Response**
 200 (OK)<br>
