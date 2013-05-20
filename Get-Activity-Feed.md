@@ -1,10 +1,11 @@
-**GET /api/movements/:movement_id/activity(.:format)**
+**GET /api/:locale/movements/:movement_id/activity(.:format)**
 
 Retrieves the activity feed for the requested Content Module ID if provided, otherwise it retrieves the activity feed for the whole movement
 
 | Parameters         |               |
 | ------------------ | ------------- |
 | movement_id<br>`Mandatory`      | Movement Id for which we want to retrieve the Activity Feed|
+| locale<br>`Mandatory` | Activity Feed localized version |
 | module_id<br>`Optional`      | Module Id for which we want to retrieve the Activity Feed              |
 | type<br>`Optional`      | Activity Type, must be either 'comments' or empty / not sent. If ''comments'', retrieves only user activities which contain a comment |
 
@@ -23,9 +24,8 @@ Retrieves the activity feed for the requested Content Module ID if provided, oth
 
 
 ## **Example Request**
-
+GET /api/en/movements/test-movement/activity.json<br>
 Content-Type: application/x-www-form-urlencoded<br>
-Accept-Language: "en"<br>
 ```
 module_id=1234&type=comments
 ```
