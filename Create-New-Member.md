@@ -29,7 +29,6 @@ Creates a new Member on Platform for given movement id.<br>
 
 POST /api/movements/test-movement/members.json<br>
 Content-Type: application/x-www-form-urlencoded<br>
-Accept-Language: en<br>
 ```
 member%5Bemail%5D=newmember%40example.com
 ```
