@@ -1,10 +1,11 @@
-**POST /api/movements/:movement_id/action_pages/:id/take_action(.:format)**
+**POST /api/:locale/movements/:movement_id/action_pages/:id/take_action(.:format)**
 
 Take action on the requested action page's ask module which can be a Petition, Donation, Email Targerts, Join or Unsubscribe.
 
 | Parameters         |               |
 | ------------------ | ------------- |
 | movement_id<br>`Mandatory` | Movement Id for which we want to retrieve member fields |
+| locale<br>`Mandatory` | Action Page locale. Used to set the member's language |
 | id<br>`Mandatory` | Action Page Id |
 | member_info[first_name]<br>`Optional` | Member First Name |
 | member_info[last_name]<br>`Optional` | Member Last Name  |
@@ -45,9 +46,8 @@ Take action on the requested action page's ask module which can be a Petition, D
 | **member_id** | Member identifier |
 
 ## **Example Request**
-
+POST /api/en/movements/test-movement/action_pages/1234/take_action.json<br>
 Content-Type: application/x-www-form-urlencoded<br>
-Accept-Language: "en"
 
 Petition example:
 
