@@ -1,4 +1,4 @@
-**GET /api/movements/:movement_id/members/:email(.:format)**
+**GET /api/movements/:movement_id/members(.:format)**
 
 Returns the requested member's data 
 
@@ -22,7 +22,11 @@ Returns the requested member's data
 | **_Member's fields_**<br>i.e.: first_name, last_name, email, etc. | See [Member](https://github.com/PurposeOpen/Platform/wiki/Response-fields#member) |
 
 ## **Example Request**
-Accept-Language: "en"
+GET /api/movements/test-movement/members<br>
+Content-Type: application/x-www-form-urlencoded<br>
+```
+email=newmember%40example.com
+```
 
 ## **Example Response**
 200 (OK) <br>
