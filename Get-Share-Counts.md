@@ -1,4 +1,4 @@
-**GET /api/movements/:movement_id/action_pages/:id/share_counts(.:format)**
+**GET /api/:locale/movements/:movement_id/action_pages/:id/share_counts(.:format)**
 
 
 Retrieves the shares count for the requested action page
@@ -6,7 +6,8 @@ Retrieves the shares count for the requested action page
 | Parameters         |               |
 | ------------------ | ------------- |
 | movement_id<br>`Mandatory` | Movement ID for which we want to retrieve the share counts |
-| id<br>`Mandatory` | Action Page ID for which we want to retrieve the share counts |
+| locale<br>`Mandatory` | Action Page localized version |
+| id<br>`Mandatory` | Action Page Id for which we want to retrieve the share counts |
 
 ## Response
 
@@ -22,8 +23,7 @@ Retrieves the shares count for the requested action page
 | **_Share counts_** | See [Share Counts](https://github.com/PurposeOpen/Platform/wiki/Response-fields#share-counts) |
 
 ## **Example Request**
-
-Accept-Language: "en"
+GET /api/en/movements/test-movement/action_pages/909/share_counts.json
 
 ## **Example Response**
 200 (OK)<br>
