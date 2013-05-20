@@ -29,9 +29,8 @@ Sends a notification email to Platform Administrator reporting payment error.
 No content is returned in the response.
 
 ## **Example Request**
-
+POST /api/movements/test-movement/action_pages/1234/donation_payment_error.json<br>
 Content-Type: application/x-www-form-urlencoded<br>
-Accept-Language: "en"<br>
 
 ```
 payment_error_data%5Berror_code%5D=1111&payment_error_data%5Bmessage%5D=An error occurred&payment_error_data%5Bdonation_payment_method%5D=credit_card&payment_error_data%5Bdonation_amount_in_cents%5D=10000&payment_error_data%5Bdonation_currency%5D=usd&member_info%5Bfirst_name%5D=John&member_info%5Blast_name%5D=Doe&member_info%5Bemail%5D=john.doe@example.com&member_info%5Bcountry_iso%5D=us&member_info%5Blanguage_iso%5D=en
