@@ -1,10 +1,11 @@
-**GET /api/movements/:movement_id/content_pages/:id/preview(.:format)**
+**GET /api/:locale/movements/:movement_id/content_pages/:id/preview(.:format)**
 
 Gets the preview of the Content Page with the requested ID 
 
 | Parameters         |               |
 | ------------------ | ------------- |
 | movement_id  <br>`Mandatory`      | Movement Id for which we want to request the Content Page Preview               |
+| locale<br>`Mandatory` | Requested Content Page localized version |
 | id  <br>`Mandatory`      | Requested Content Page Id Preview |
 
 ## Response
@@ -26,8 +27,7 @@ Gets the preview of the Content Page with the requested ID
 | **_SideBar Content Modules Field's_**<br>i.e.:  alternate_key, content, created_at, etc.  | See [Content Module](https://github.com/PurposeOpen/Platform/wiki/Response-fields#content-module)              |
 
 ## **Example Request**
-
-Accept-Language: "en"
+GET /api/en/movements/test-movement/content_pages/35729/preview.json
 
 ## **Example Response**
 200 (OK)<br>
