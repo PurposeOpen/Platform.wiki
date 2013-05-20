@@ -1,9 +1,10 @@
-**GET /api/movements/:movement_id(.:format)**
+**GET /api/:locale/movements/:movement_id(.:format)**
 Returns movement and homepage info
 
 | Parameters         |               |
 | ------------------ | ------------- |
 | movement_id  <br>`Mandatory`  | Required Movement Identifier |
+| locale  <br>`Mandatory`  | Movement content 's locale |
 
 ## Response
 
@@ -29,8 +30,7 @@ Returns movement and homepage info
 
 
 ## **Example Request**
-
-Accept-Language: "en"
+GET /api/en/movements/movement.json
 
 ## **Example Response**
 200 (OK)<br>
