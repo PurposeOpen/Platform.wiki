@@ -47,8 +47,8 @@ Returns a Donation with the requested subscription ID
 | **_action_page_** |  See [Action Page](https://github.com/PurposeOpen/Platform/wiki/Response-fields#action-page) |
 
 ## **Example Request**
+GET /api/movements/test-movement/donations.json<br>
 Content-Type: application/x-www-form-urlencoded<br>
-Accept-Language: "en"<br>
 ```
 subscription_id=1aa1b2c3dd01234a7111122dddaa0fff
 ```
