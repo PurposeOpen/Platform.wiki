@@ -75,14 +75,28 @@ If you are using [asset_sync](https://github.com/rumblelabs/asset_sync), there a
 **DISABLE_QUICK_GO**=(true/false)
 - Feature toggle for 'quick-go' search bar.
 
+**READONLY_DATABASE_URL**
+- Database url to use for list cutting and blasting, in order to move the query load off of the main database.
+
+#### Donations
+
 **ENABLE_501C3_DONATIONS**=(true/false)
 - Feature toggle for 501C3 donations.
 
 **ENABLE_DONATION_TYPES**=(true/false)
 - Feature toggle for creating 501C3 and 501C4 donations.
 
-**READONLY_DATABASE_URL**
-- Database url to use for list cutting and blasting, in order to move the query load off of the main database.
+**MOVEMENT-SLUG_CONTACT_EMAIL**=(email address)
+- Email address users should contact for recurring donations support. Appears in email to donor.
+
+**MOVEMENT-SLUG_PAYPALERROR_EMAIL_RECIPIENTS**=(comma-separated list of email addresses)
+- Email addresses that get sent notification of transaction errors.
+
+**MOVEMENT-SLUG_501C3_RECURLY_KEY**=(key)
+- Key for recurly account used for 501C3 donations.
+
+**MOVEMENT-SLUG_501C4_RECURLY_KEY**=(key)
+- Key for recurly account used for 501C4 donations.
 
 ### Movement app
 
