@@ -6,7 +6,7 @@ The Purpose Platform is a global open source project committed to building multi
 - [Learn](https://github.com/PurposeOpen/Platform/wiki/Developers) how to run the Purpose Platform and how you can strengthen the open source community.
 
 ### Platform Partners
-- If you're interested in using the platform for your organization, contact <erika@purpose.com>.
+- If you're interested in using the Purpose Platform for your organization, contact <erika@purpose.com>.
 
 ### Community
 - [Developer discussions](http://groups.google.com/group/purpose-platform-dev)
