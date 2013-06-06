@@ -13,7 +13,7 @@ The Purpose Platform is a global open source project committed to building multi
 - [General discussions](http://groups.google.com/group/purpose-platform-general)
 
 ### [Other Projects](https://github.com/PurposeOpen/Platform/wiki/Other-Projects)
-- [Discover](https://github.com/PurposeOpen/Platform/wiki/Other-Projects) other open source projects at Purpose, including Meu Rio and Crowdring.
+- [Discover](https://github.com/PurposeOpen/Platform/wiki/Other-Projects) other open source projects at Purpose, including [Meu Rio](https://github.com/meurio/meurio) and [Crowdring](https://github.com/therules/CrowdRing).
 
 ### [License](https://github.com/PurposeOpen/Platform/wiki/License)
 - We use the [AGPLv3 license](https://github.com/PurposeOpen/Platform/wiki/License).
