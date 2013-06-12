@@ -8,4 +8,6 @@
 
 ### [Environment Variables](https://github.com/PurposeOpen/Platform/wiki/Environment-Variables)
 
+### [Background Jobs](https://github.com/PurposeOpen/Platform/wiki/Background-Jobs)
+
 ### [Secure API](https://github.com/PurposeOpen/Platform/wiki/Secure-API)
