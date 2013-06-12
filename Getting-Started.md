@@ -11,3 +11,5 @@
 ### [Background Jobs](https://github.com/PurposeOpen/Platform/wiki/Background-Jobs)
 
 ### [Secure API](https://github.com/PurposeOpen/Platform/wiki/Secure-API)
+
+### [Performance](https://github.com/PurposeOpen/Platform/wiki/Performance)
