@@ -4,7 +4,8 @@ Porpoise comprises components that are common across movement sites running on t
 
 ### Gems
 
-Move into your local movement repository in a terminal window. If Porpoise didn't create a .rvmrc file, create one with an appropriate gemset name for your movement. Follow the [steps](https://github.com/PurposeOpen/Platform/wiki/Running-Purpose-Platform-Locally-on-Mac-OS-X#gems) for the Purpose Platform to install the gems for the movement.
+Move into your local movement repository in a terminal window. If Porpoise didn't create a .rvmrc file, create one with an appropriate gemset name for your movement. Follow the [steps] 
+(https://github.com/PurposeOpen/Platform/wiki/Running-the-Purpose-Platform-Locally-on-Mac-OS-X#gems) for the Purpose Platform to install the gems for the movement.
 
 ### Environment Variables
 
