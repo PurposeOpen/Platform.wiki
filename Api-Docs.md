@@ -65,4 +65,4 @@
 
 | Resource                                                | Description                                   |
 | ------------------------------------------------------- | --------------------------------------------- |
-| [POST /api/movements/:movement_id/external_activity_events(.:format)](https://github.com/PurposeOpen/Platform/wiki)      | Create an external activity event. This is useful for integrating 3rd party action and member data (for example from [ControlShift](http://http://www.controlshiftlabs.com/)) with the Platform's member data and list cutting/blasting features.  |
+| [POST /api/movements/:movement_id/external_activity_events(.:format)](https://github.com/PurposeOpen/Platform/wiki/Create-External-Activity-Event)      | Create an external activity event. This is useful for integrating 3rd party action and member data (for example from [ControlShift](http://http://www.controlshiftlabs.com/)) with the Platform's member data and list cutting/blasting features.  |
