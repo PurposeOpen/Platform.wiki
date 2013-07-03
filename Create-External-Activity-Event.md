@@ -13,7 +13,7 @@ Creates an external activity event, creates or updates a user
 | activity<br>`Mandatory`      | The user's activity with respect to the action ('action_taken', or 'action_created').              |
 | tags<br>`Optional`      | An array of tags associated with the action.              |
 | t<br>`Optional`      | Tracking hash provided by the Platform on links to the external source. This allows the Platform to track which email generated traffic and actions for an external source.               |
-| user<br>`Mandatory`      | A hash of user data. Email is the only required field. The optional fields are: :language_iso_code, :country_iso_code, :first_name, :last_name, :postcode, :mobile_number, :home_number, :street_address, :suburb, :state.             |
+| user<br>`Mandatory`      | A hash of user data. :email is the only required field. The optional fields are: :language_iso_code (2-letter), :country_iso_code (2-letter), :first_name, :last_name, :postcode, :mobile_number, :home_number, :street_address, :suburb, :state.             |
 
 ## Response
 
