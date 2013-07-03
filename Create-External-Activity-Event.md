@@ -19,7 +19,7 @@ Creates an external activity event, creates or updates a user
 
 ### **Status Code**
 
-`201` if Successful  
+`201` if Created  
 `422` if invalid external activity event or user  
 `500` if exception
 
