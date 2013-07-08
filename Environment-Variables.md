@@ -22,6 +22,9 @@ The environment variables below are required in order to run the movement on Pur
 **SENDGRID_USERNAME**
 - Credentials for sendgrid account used for sending platform admin administration emails (admin creation/password change).
 
+**DEVISE_MAIL_SENDER_ADDRESS**
+- The 'from address' used by devise mailers.
+
 **[MOVEMENT-SLUG]_BLAST_EMAIL_DOMAIN**  
 **[MOVEMENT-SLUG]_BLAST_EMAIL_PASSWORD**  
 **[MOVEMENT-SLUG]_BLAST_EMAIL_USERNAME**
