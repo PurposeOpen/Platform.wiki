@@ -61,7 +61,7 @@
 | ------------------------------------------------------- | --------------------------------------------- |
 | [POST /api/movements/:movement_id/shares(.:format)](https://github.com/PurposeOpen/Platform/wiki/Create-Share)      | Creates a new share for the requested action page, user and type of share  |
 
-## External Activity Events (Coming Soon)
+## External Activity Events
 
 | Resource                                                | Description                                   |
 | ------------------------------------------------------- | --------------------------------------------- |
