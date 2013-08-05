@@ -41,8 +41,8 @@ The environment variables below are required in order to run the movement on Pur
   * For example 'Test Movement' ([the MOVEMENT_NAME environment var set in the movement app](https://github.com/PurposeOpen/Platform/wiki/_preview#movement-app)) becomes 'TESTMOVEMENT'.
   * therefore the full variable would be: TESTMOVEMENT_TARGET_EMAIL_DOMAIN
   
-**JOIN_EMAIL_TO**=no-reply@yourdomain.com
-- email address to send the api request to sendgrid with. It does not matter what you put here, it is only used to make the request to sendgrid. The recipient of the email is the user's email address.
+**NO_REPLY_ADDRESS**=no-reply@yourdomain.com
+- Email address to send the api request to sendgrid with. It does not matter what you put here, it is only used to make the request to sendgrid. The recipient of the email is the user's email address. This address is also used for sending emails to users that have just joined the movement.
 
 **ENABLE_UNFILTERED_BLASTING**=(true/false)
 - Toggles whether blasting to users with any email domain is enabled. If unset or set to false, blasts only go to emails with domains specified in the WHITELISTED_EMAIL_TEST_DOMAINS environment variable.
