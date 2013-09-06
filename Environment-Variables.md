@@ -101,6 +101,17 @@ If you are using [asset_sync](https://github.com/rumblelabs/asset_sync), there a
 **MOVEMENT-SLUG_501C4_RECURLY_KEY**=(key)
 - Key for recurly account used for 501C4 donations.
 
+#### Mapping
+
+**GOOGLE_API_KEY**
+- API key used to sign Google Maps javascript url (KEYED_GOOGLE_MAPS_JS_URL). This is not required, and if not set, the Platform will use a url that doesn't require an API key (GOOGLE_MAPS_JS_URL).
+
+**GOOGLE_MAPS_JS_URL**
+- Set to override the default: http://maps.google.com/maps/api/js?sensor=false
+
+**KEYED_GOOGLE_MAPS_JS_URL**
+- Set to override the default: https://maps.googleapis.com/maps/api/js?key=#{ENV["GOOGLE_API_KEY"]}&sensor=false
+
 ### Movement app
 
 If you are using [asset_sync](https://github.com/rumblelabs/asset_sync), there are several env variables that need to be set up.
