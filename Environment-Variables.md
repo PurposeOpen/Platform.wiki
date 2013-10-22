@@ -114,10 +114,23 @@ If you are using [asset_sync](https://github.com/rumblelabs/asset_sync), there a
 
 ### Movement app
 
-If you are using [asset_sync](https://github.com/rumblelabs/asset_sync), there are several env variables that need to be set up.
+If you are using [asset_sync](https://github.com/rumblelabs/asset_sync), there are several env variables that need to be set up. Details are on the asset_sync [readme](https://github.com/rumblelabs/asset_sync#built-in-initializer-environment-variables).
 
 **ENABLE_ACTIVITY_FEED**=(true/false)
 - Feature toggle for activity feed.
 
 **MOVEMENT_BASIC_AUTH_PASSWORD**
 - Password for basic authentication of API calls.
+
+#### Donations
+
+PAYPAL_501C3_API_LOGIN  
+PAYPAL_501C3_API_PASSWORD  
+PAYPAL_501C3_API_SIGNATURE  
+PAYPAL_501C4_API_LOGIN  
+PAYPAL_501C4_API_PASSWORD  
+PAYPAL_501C4_API_SIGNATURE
+
+501C3 and 501C4 are two types of non-profit organizations in the US that have different tax requirements. When creating a donation page in the Purpose Platform, you can select whether the donation goes toward 501C3 or 501C4 activity. The environment variables above allow you to specify an account that will receive each type of donation.
+
+Create a sandbox account at [developer.paypal.com](https://developer.paypal.com/) to test donations.
