@@ -124,11 +124,11 @@ If you are using [asset_sync](https://github.com/rumblelabs/asset_sync), there a
 
 #### Donations
 
-**PAYPAL_501C3_API_LOGIN**
-**PAYPAL_501C3_API_PASSWORD**
-**PAYPAL_501C3_API_SIGNATURE**
-**PAYPAL_501C4_API_LOGIN**
-**PAYPAL_501C4_API_PASSWORD**
+**PAYPAL_501C3_API_LOGIN**  
+**PAYPAL_501C3_API_PASSWORD**  
+**PAYPAL_501C3_API_SIGNATURE**  
+**PAYPAL_501C4_API_LOGIN**  
+**PAYPAL_501C4_API_PASSWORD**  
 **PAYPAL_501C4_API_SIGNATURE**
 
 501C3 and 501C4 are two types of non-profit organizations in the US that have different tax requirements. When creating a donation page in the Purpose Platform, you can select whether the donation goes toward 501C3 or 501C4 activity. The environment variables above allow you to specify an account that will receive each type of donation.
