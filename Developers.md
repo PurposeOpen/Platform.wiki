@@ -6,8 +6,6 @@
 
 ### [Versioning](https://github.com/PurposeOpen/Platform/wiki/Versioning)
 
-### [Roadmap](https://github.com/PurposeOpen/Platform/wiki/Roadmap)
-
 ### [Hosting](https://github.com/PurposeOpen/Platform/wiki/Hosting)
 
 ### [FAQ](https://github.com/PurposeOpen/Platform/wiki/Developer-FAQ)
