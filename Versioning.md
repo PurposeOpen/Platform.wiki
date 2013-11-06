@@ -1,8 +1,6 @@
 We have a single 'release' branch that accumulates all of the releases instead of a branch for each release.
 
-The releases on the 'release' branch are tagged with version numbers prefixed with 'r'. For example 'r.0.8.0'.
-
-Stable releases are on the master branch, and are tagged with version numbers prefixed with 'v'. For example 'v0.8.0'.
+Stable releases are on the master branch.
 
 The latest code is on the 'develop' branch and is the least stable.
 
