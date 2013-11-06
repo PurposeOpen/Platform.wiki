@@ -43,4 +43,4 @@ The branching model is based on one [described](http://nvie.com/posts/a-successf
 
 ***
 
-For more details on using GitHub with this workflow, see the [diaspora project's](https://github.com/diaspora/diaspora/wiki/Git-Workflow) docs, which served as a model for ours.
+For more details on using GitHub with this workflow, see the [diaspora project's](https://wiki.diasporafoundation.org/Git_workflow) docs, which served as a model for ours.
