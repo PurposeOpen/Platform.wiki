@@ -38,7 +38,7 @@ Typically, the organic growth of your business will, by its nature, create an id
 
 ISPs keep monthly histories of all the email being sent to their systems. Therefore, you can expect to accomplish a sufficient warmup within about 30 days. You should be able to gradually increase your outbound traffic from about 1,000-2,000 emails/day (at the outset) up to 100,000-500,000 emails/day when the process is complete.
 
-### 4. What does SendGrid do to prepare its IPs for their customers?
+### What does SendGrid do to prepare its IPs for their customers?
 We are constantly working on different approaches to allow our customers to begin sending the email volume that their business demands as soon as possible. We take the first step of evaluating the history and cleanliness of the IPs that we put into our inventory – if a block doesn’t meet our standards, we send them back. Once we’ve determined that our IPs have an acceptable pre-existing reputation, we then distribute those with the highest reputations first. This gives those with lesser reputations some time to cool off a bit and get ready for future assignment. We will continue to innovate in this space, because we see it as an important piece of our overall service offering.
 
 You might be thinking, “why haven’t I encountered this whole warmup issue at other ESPs?” The answer is simple: many of them, especially those focused on marketing email tools, do not offer dedicated IP addresses to their customers. Most often, ESPs simply place everyone on a shared cluster by default. While it may be less cost effective and more technically complicated, we think it is important to empower our users by allowing them to earn their own reputation on their own IP.
