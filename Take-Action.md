@@ -29,6 +29,7 @@ Take action on the requested action page's ask module which can be a Petition, D
 | action_info[cc_me]<br>`Email Targets`<br>`Optional` | Emails Targets cc/me |
 | action_info[subject]<br>`Email Targets`<br>`Optional` | Email Targets Subject |
 | action_info[body]<br>`Email Targets`<br>`Optional` |  Email Targets Body|
+| action_info[email]<br>`All Actions`<br>`Optional` |  Email tracking hash|
 
 ## Response
 
