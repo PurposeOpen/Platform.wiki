@@ -7,7 +7,7 @@ Creates a new Member on Platform for given movement id.<br>
 | ------------------ | ------------- |
 | movement_id  <br>`Mandatory`      | Movement Id for which we want to create a new Member               |
 | member[email] <br>`Mandatory`      | New Member Email Adress              |
-| t <br>`Mandatory`      | Email tracking hash              |
+| t <br>`Optional`      | Email tracking hash              |
 
 ## Response
 
