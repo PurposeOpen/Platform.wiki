@@ -50,7 +50,7 @@ Join the Community:
 [General Discussions](http://groups.google.com/group/purpose-platform-general)  
 [Developer Discussions](http://groups.google.com/group/purpose-platform-dev)
 
-### Contribute code:  
+Contribute code:  
 [Codebase](https://github.com/PurposeOpen/Platform)  
 [Documentation](https://github.com/PurposeOpen/Platform/wiki)
 
