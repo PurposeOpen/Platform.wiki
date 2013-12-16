@@ -35,4 +35,4 @@ Unsubscribe tracking uses the same mechanism as tracking actions taken from emai
 
 ### Spam and Bounces
 There are endpoints on the Platform that receive spam and bounce events from Sendgrid:  
-[:event_handler](https://github.com/PurposeOpen/Platform/blob/develop/app/controllers/api/sendgrid_controller.rb#L3)
+[:event_handler](https://github.com/PurposeOpen/Platform/blob/develop/app/controllers/api/sendgrid_controller.rb)
