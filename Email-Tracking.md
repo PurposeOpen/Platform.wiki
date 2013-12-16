@@ -9,7 +9,7 @@ A 1px x 1px gif is embedded in each HTML email sent by the Platform. When a user
 ### Clicks
 When preparing to send a blast email, the Platform appends a tracking hash ('t' parameter) to all links in the email. The tracking hash is an encoded form of the email ID and user ID (email recipient).
 
-When a user clicks on a link to the movement site with the tracking hash on it, the movement site detects the tracking hash and [notifies](https://github.com/PurposeOpen/Porpoise/blob/master/app/controllers/porpoise_application_controller.rb) the Platform via [API](https://github.com/PurposeOpen/Platform/blob/develop/app/controllers/api/email_tracking_controller.rb) of the tracking hash, the type of page, and the page ID.
+When a user clicks on a link to the movement site with the tracking hash on it, the movement site detects the tracking hash and [notifies (def track_email_click)](https://github.com/PurposeOpen/Porpoise/blob/master/app/controllers/porpoise_application_controller.rb) the Platform via [API (def email_clicked)](https://github.com/PurposeOpen/Platform/blob/develop/app/controllers/api/email_tracking_controller.rb) of the tracking hash, the type of page, and the page ID.
 
 If a link is clicked and an open has not been recorded yet, an open is recorded since a click implies an open.
 
