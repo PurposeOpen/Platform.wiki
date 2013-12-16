@@ -4,7 +4,7 @@ The Purpose Platform tracks email activity (sent, opened, clicked) in parallel w
 When a blast email is sent, the Platform sends requests to Sendgrid to send emails in batches. A sent event for each email/user pair is recorded when the request is sent to Sendgrid. Sendgrid then sends the emails to users; sending may be throttled at Sendgrid.
 
 ### Opens
-A 1px x 1px gif is embedded in each HTML email sent by the Platform. When a user opens the email, if they allow images to be loaded, a request for the image will be sent to the movement site. The movement site serves the image and notifies the Platform of the open via API [:email_opened](https://github.com/PurposeOpen/Platform/blob/develop/app/controllers/api/email_tracking_controller.rb). The Porpoise gem [:index](https://github.com/PurposeOpen/Porpoise/blob/master/app/controllers/porpoise/beacon_controller.rb) provides this functionality on the movement site.
+A 1px x 1px gif is embedded in each HTML email sent by the Platform. When a user opens the email, if they allow images to be loaded, a request for the image will be sent to the movement site. The movement site serves the image and notifies the Platform of the open via API [(:email_opened)](https://github.com/PurposeOpen/Platform/blob/develop/app/controllers/api/email_tracking_controller.rb). The Porpoise gem [(:index)](https://github.com/PurposeOpen/Porpoise/blob/master/app/controllers/porpoise/beacon_controller.rb) provides this functionality on the movement site.
 
 ### Clicks
 When preparing to send a blast email, the Platform appends a tracking hash ('t' parameter) to all links in the email. The tracking hash is an encoded form of the email ID and user ID (email recipient).
