@@ -16,7 +16,7 @@ If a link is clicked and an open has not been recorded yet, an open is recorded 
 ### Action taken
 When a user signs an action page and they visited the page via an email link, the tracking hash will be in the URL they visit. When the form is submitted, the tracking parameter (‘t’) needs to be passed to the Platform API:
 
-[https://github.com/PurposeOpen/Porpoise/blob/master/app/controllers/porpoise/actions_controller.rb](https://github.com/PurposeOpen/Porpoise/blob/master/app/controllers/porpoise/actions_controller.rb)  
-[https://github.com/PurposeOpen/Platform/blob/develop/app/controllers/api/action_pages_controller.rb](https://github.com/PurposeOpen/Platform/blob/develop/app/controllers/api/action_pages_controller.rb)  
+[def do_take_action](https://github.com/PurposeOpen/Porpoise/blob/master/app/controllers/porpoise/actions_controller.rb)  
+[def action_info_from](https://github.com/PurposeOpen/Platform/blob/develop/app/controllers/api/action_pages_controller.rb)  
 [https://github.com/PurposeOpen/Platform/wiki/Take-Action](https://github.com/PurposeOpen/Platform/wiki/Take-Action)
 
