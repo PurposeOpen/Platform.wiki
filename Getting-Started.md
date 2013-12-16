@@ -10,9 +10,9 @@
 
 ### [Background Jobs](https://github.com/PurposeOpen/Platform/wiki/Background-Jobs)
 
-### [Sending Email / Warming Up IP Addresses](https://github.com/PurposeOpen/Platform/wiki/Sending-Emails---Warm-Up-IP-Addresses)
-
 ### [Email Tracking](https://github.com/PurposeOpen/Platform/wiki/Email-Tracking)
+
+### [Sending Email / Warming Up IP Addresses](https://github.com/PurposeOpen/Platform/wiki/Sending-Emails---Warm-Up-IP-Addresses)
 
 ### [Secure API](https://github.com/PurposeOpen/Platform/wiki/Secure-API)
 
