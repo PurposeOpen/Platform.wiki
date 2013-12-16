@@ -27,3 +27,8 @@ If you want email tracking to work with join forms on non-action pages, for exam
 
 [:create](https://github.com/PurposeOpen/Platform/blob/develop/app/controllers/api/members_controller.rb)  
 [https://github.com/PurposeOpen/Platform/wiki/Create-New-Member](https://github.com/PurposeOpen/Platform/wiki/Create-New-Member)
+
+### Unsubscribes
+Unsubscribe tracking uses the same mechanism as tracking actions taken from email clicks.
+
+[:take_action](https://github.com/PurposeOpen/Platform/blob/develop/app/models/unsubscribe_module.rb)
