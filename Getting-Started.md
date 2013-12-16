@@ -12,6 +12,8 @@
 
 ### [Sending Email / Warming Up IP Addresses](https://github.com/PurposeOpen/Platform/wiki/Sending-Emails---Warm-Up-IP-Addresses)
 
+### [Email Tracking](https://github.com/PurposeOpen/Platform/wiki/Email-Tracking)
+
 ### [Secure API](https://github.com/PurposeOpen/Platform/wiki/Secure-API)
 
 ### [Performance](https://github.com/PurposeOpen/Platform/wiki/Performance)
