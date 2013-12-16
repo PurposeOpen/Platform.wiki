@@ -12,3 +12,11 @@ When preparing to send a blast email, the Platform appends a tracking hash ('t' 
 When a user clicks on a link to the movement site with the tracking hash on it, the movement site detects the tracking hash and [notifies](https://github.com/PurposeOpen/Porpoise/blob/master/app/controllers/porpoise_application_controller.rb) the Platform via [API](https://github.com/PurposeOpen/Platform/blob/develop/app/controllers/api/email_tracking_controller.rb) of the tracking hash, the type of page, and the page ID.
 
 If a link is clicked and an open has not been recorded yet, an open is recorded since a click implies an open.
+
+### Action taken
+When a user signs an action page and they visited the page via an email link, the tracking hash will be in the URL they visit. When the form is submitted, the tracking parameter (‘t’) needs to be passed to the Platform API:
+
+[https://github.com/PurposeOpen/Porpoise/blob/master/app/controllers/porpoise/actions_controller.rb](https://github.com/PurposeOpen/Porpoise/blob/master/app/controllers/porpoise/actions_controller.rb)  
+[https://github.com/PurposeOpen/Platform/blob/develop/app/controllers/api/action_pages_controller.rb](https://github.com/PurposeOpen/Platform/blob/develop/app/controllers/api/action_pages_controller.rb)  
+[https://github.com/PurposeOpen/Platform/wiki/Take-Action](https://github.com/PurposeOpen/Platform/wiki/Take-Action)
+
