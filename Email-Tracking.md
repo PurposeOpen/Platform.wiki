@@ -9,14 +9,14 @@ A 1px x 1px gif is embedded in each HTML email sent by the Platform. When a user
 ### Clicks
 When preparing to send a blast email, the Platform appends a tracking hash ('t' parameter) to all links in the email. The tracking hash is an encoded form of the email ID and user ID (email recipient).
 
-When a user clicks on a link to the movement site with the tracking hash on it, the movement site detects the tracking hash and [notifies (def track_email_click)](https://github.com/PurposeOpen/Porpoise/blob/master/app/controllers/porpoise_application_controller.rb) the Platform via [API (def email_clicked)](https://github.com/PurposeOpen/Platform/blob/develop/app/controllers/api/email_tracking_controller.rb) of the tracking hash, the type of page, and the page ID.
+When a user clicks on a link to the movement site with the tracking hash on it, the movement site detects the tracking hash and [notifies (:track_email_click)](https://github.com/PurposeOpen/Porpoise/blob/master/app/controllers/porpoise_application_controller.rb) the Platform via [API (:email_clicked)](https://github.com/PurposeOpen/Platform/blob/develop/app/controllers/api/email_tracking_controller.rb) of the tracking hash, the type of page, and the page ID.
 
 If a link is clicked and an open has not been recorded yet, an open is recorded since a click implies an open.
 
 ### Action taken
 When a user signs an action page and they visited the page via an email link, the tracking hash will be in the URL they visit. When the form is submitted, the tracking parameter (‘t’) needs to be passed to the Platform API:
 
-[def do_take_action](https://github.com/PurposeOpen/Porpoise/blob/master/app/controllers/porpoise/actions_controller.rb)  
-[def action_info_from](https://github.com/PurposeOpen/Platform/blob/develop/app/controllers/api/action_pages_controller.rb)  
+[:do_take_action](https://github.com/PurposeOpen/Porpoise/blob/master/app/controllers/porpoise/actions_controller.rb)  
+[:action_info_from](https://github.com/PurposeOpen/Platform/blob/develop/app/controllers/api/action_pages_controller.rb)  
 [https://github.com/PurposeOpen/Platform/wiki/Take-Action](https://github.com/PurposeOpen/Platform/wiki/Take-Action)
 
