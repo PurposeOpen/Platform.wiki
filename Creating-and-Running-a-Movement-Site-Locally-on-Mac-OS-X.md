@@ -1,3 +1,7 @@
+### Movement site template
+
+We have created a [demo movement](https://github.com/PurposeOpen/Movement) site that you are free to use and modify.
+
 ### Porpoise gem
 
 Porpoise comprises components that are common across movement sites running on the Purpose Platform. It handles communication between the movement and the Purpose Platform, and provides basic views. It also generates a movement you can use to get started. There is more info on Porpoise on the [project page](https://github.com/PurposeOpen/Porpoise).
