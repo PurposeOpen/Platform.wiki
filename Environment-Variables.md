@@ -81,6 +81,12 @@ If you are using [asset_sync](https://github.com/rumblelabs/asset_sync), there a
 **READONLY_DATABASE_URL**
 - Database url to use for list cutting and blasting, in order to move the query load off of the main database.
 
+**S3_BUCKET_NAME**=(name of S3 bucket)
+- Specifies S3 bucket to use for images and assets uploaded by admins.
+
+**CDN_HOST**=(e.g. 'cdnxyz.cloudfront.net')
+- Specifies CDN host to use for links to images and assets uploaded by admins. If unspecified, links will be to S3 directly.
+
 #### Donations
 
 **ENABLE_501C3_DONATIONS**=(true/false)
