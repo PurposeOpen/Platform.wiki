@@ -7,6 +7,7 @@ Creates a new Member on Platform for given movement id.<br>
 | ------------------ | ------------- |
 | movement_id  <br>`Mandatory`      | Movement Id for which we want to create a new Member               |
 | member[email] <br>`Mandatory`      | New Member Email Adress              |
+| member[language] <br> `Mandatory` | New Member Language ISO Code |
 | t <br>`Optional`      | Email tracking hash              |
 
 ## Response
@@ -31,7 +32,7 @@ Creates a new Member on Platform for given movement id.<br>
 POST /api/movements/test-movement/members.json<br>
 Content-Type: application/x-www-form-urlencoded<br>
 ```
-member%5Bemail%5D=newmember%40example.com
+member%5Bemail%5D=newmember%40example.com%26member%5Blanguage%5D=en
 ```
 
 ## **Example Response**
