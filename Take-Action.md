@@ -16,6 +16,8 @@ Take action on the requested action page's ask module which can be a Petition, D
 | member_info[home_number]<br>`Optional` | Member home number  |
 | member_info[suburb]<br>`Optional` | Member suburb address |
 | member_info[street_address]<br>`Optional` | Member address |
+| member_info[opt_in_ip_address]<br>`Optional` | IP address of the new member |
+| member_info[opt_in_url]<br>`Optional` | URL of the page from which the new member subscribed |
 | action_info[comment]<br>`Petitions`<br>`Optional` | Petition comment |
 | action_info[currency]<br>`Donations`<br>`Mandatory` | Donation Currency |
 | action_info[amount]<br>`Donations`<br>`Mandatory` | Donation Amount |
