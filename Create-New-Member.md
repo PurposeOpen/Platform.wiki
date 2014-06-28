@@ -8,6 +8,8 @@ Creates a new Member on Platform for given movement id.<br>
 | movement_id  <br>`Mandatory`      | Movement Id for which we want to create a new Member               |
 | member[email] <br>`Mandatory`      | New Member Email Adress              |
 | member[language] <br> `Mandatory` | New Member Language ISO Code |
+| member[opt_in_ip_address] <br> `Optional` | IP address of the new member |
+| member[opt_in_url] <br> `Optional` | URL of the page from which the new member subscribed |
 | t <br>`Optional`      | Email tracking hash              |
 
 ## Response
