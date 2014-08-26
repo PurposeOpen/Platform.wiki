@@ -1,6 +1,6 @@
 **POST /api/:locale/movements/:movement_id/action_pages/:id/take_action(.:format)**
 
-Take action on the requested action page's ask module which can be a Petition, Donation, Email Targerts, Join or Unsubscribe.
+Take action on the requested action page's ask module which can be a Petition, Donation, Email Targets, Join or Unsubscribe.
 
 | Parameters         |               |
 | ------------------ | ------------- |
