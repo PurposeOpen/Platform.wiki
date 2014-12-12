@@ -1,7 +1,7 @@
 **POST /api/movements/:movement_id/members(.:format)**
 
 Creates a new Member on Platform for given movement id.<br> 
-**Note:** This is intended to be used from the Join page, where **only** the member's email is supplied, therefore any other member fields sent on the request will be ignored and won't be assigned to the new member.
+**Note:** This is intended to be used from a non-action page join form (for example a join form on the homepage or about page). The movement must have a join page named 'join' set up.
 
 | Parameters         |               |
 | ------------------ | ------------- |
